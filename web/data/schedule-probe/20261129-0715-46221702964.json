@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "event_name": "schedule",
+  "workflow": "Schedule Probe",
+  "repository": "S1lverYin/paper-daily",
+  "schedule": "15 23 * * *",
+  "slot_china": "07:15",
+  "planned_utc": "2026-11-28T23:15:00+00:00",
+  "planned_china": "2026-11-29T07:15:00+08:00",
+  "recorded_at_utc": "2026-11-29T03:44:20.278535+00:00",
+  "recorded_at_china": "2026-11-29T11:44:20.278535+08:00",
+  "queue_delay_minutes": 269.34,
+  "run_id": "46221702964",
+  "run_attempt": "1",
+  "run_url": "https://github.com/S1lverYin/paper-daily/actions/runs/46221702964",
+  "actor": "S1lverYin",
+  "note": "recorded_at includes runner startup and checkout time, so it is a conservative delay estimate"
+}
