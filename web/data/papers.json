@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sat, 05 Dec 2026 08:46:48 +0000",
-  "generated_at_iso": "2026-12-05T08:46:48.884318+00:00",
+  "generated_at": "Sun, 06 Dec 2026 08:32:03 +0000",
+  "generated_at_iso": "2026-12-06T08:32:03.076920+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -452,125 +452,6 @@
       },
       "first_seen_at": "2026-11-30T09:26:51.245988+00:00",
       "last_seen_at": "2026-11-30T09:26:51.245988+00:00",
-      "retained_from_previous_run": true
-    },
-    {
-      "id": "2611.33361v1",
-      "source": "arXiv",
-      "title": "Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms",
-      "authors": [
-        "Chandrashekhar B. Khare",
-        "Stefan Patrikis"
-      ],
-      "summary": "Let $F$ be a totally real field and let $Π$ be a regular algebraic cuspidal automorphic representation of $\\mathrm{GL}_2(\\mathbb A_F)$. Under the usual Taylor-Wiles residual irreducibility hypothesis, we prove the vanishing of the adjoint Bloch-Kato Selmer group with characteristic-zero coefficients and give an explicit upper bound for a corresponding Selmer group with divisible coefficients. The argument revisits Wiles's use of level raising at Taylor-Wiles primes. In place of freeness or almost freeness of automorphic cohomology over a Hecke algebra, we compare congruence modules at the original and auxiliary levels and control the part of the Hecke cotangent space detected by the automorphic module. This produces Galois cohomology classes with prescribed ramification at the auxiliary primes. The resulting bounds depend explicitly on congruence data at the original automorphic level and on torsion in cotangent spaces of local deformation rings.",
-      "published": "2026-11-24T19:49:47Z",
-      "updated": "2026-11-24T19:49:47Z",
-      "paper_url": "http://arxiv.org/abs/2611.33361v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33361v1",
-      "categories": [
-        "math.NT"
-      ],
-      "seed_topic": "arithmetic_geometry",
-      "matches": [
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.9,
-          "base_score": 0.629,
-          "bridge_bonus": 0.024,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "high",
-          "reason": "关键词命中：modular forms、ramification、Selmer group；arXiv 分类重合：math.NT；motivic ↔ arithmetic；arithmetic ↔ AG；时效加分 +0.05",
-          "keyword_hits": [
-            "modular forms",
-            "ramification",
-            "Selmer group"
-          ],
-          "llm_reason": "这篇论文直接落在你的关键词上：Hilbert modular forms（全实域上 GL₂ 的自守表示、modular forms、automorphic forms），adjoint Bloch–Kato Selmer group（Bloch–Kato conjecture、Selmer group），Taylor–Wiles 方法与 Hecke 代数、congruence modules、level raising（Iwasawa theory、Galois 变形、局部变形环），以及 Galois representations、ramification、local deformation ring 等算术几何核心工具；它以自守表示的 Galois 上同调研究 Bloch–Kato 猜想，这正是 Langlands 纲领与 Bloch–Kato 猜想交汇的典型场景。相关性强，但你的描述还涵盖 étale cohomology、p-adic Hodge theory（B_dR、B_cris）、abelian varieties、Diophantine geometry 等更广主题，这篇论文聚焦 GL₂ 自守侧与 Selmer 群、变形理论，匹配关键词较集中，属高相关但非覆盖全部方向：match_level 应为 high（而非仅 medium），因为 Selmer group、Bloch–Kato、modular forms、Galois representation、congruence modules 都是你关键词里的核心条目。"
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.074,
-          "base_score": 0.015,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "low",
-          "reason": "arithmetic ↔ AG；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.072,
-          "base_score": 0.013,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "low",
-          "reason": "motivic ↔ arithmetic；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.059,
-          "base_score": 0.012,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "low",
-          "reason": "时效加分 +0.05",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "arithmetic_geometry",
-        "topic_name": "Arithmetic Geometry",
-        "score": 0.9,
-        "base_score": 0.629,
-        "bridge_bonus": 0.024,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.047,
-        "level": "high",
-        "reason": "关键词命中：modular forms、ramification、Selmer group；arXiv 分类重合：math.NT；motivic ↔ arithmetic；arithmetic ↔ AG；时效加分 +0.05",
-        "keyword_hits": [
-          "modular forms",
-          "ramification",
-          "Selmer group"
-        ],
-        "llm_reason": "这篇论文直接落在你的关键词上：Hilbert modular forms（全实域上 GL₂ 的自守表示、modular forms、automorphic forms），adjoint Bloch–Kato Selmer group（Bloch–Kato conjecture、Selmer group），Taylor–Wiles 方法与 Hecke 代数、congruence modules、level raising（Iwasawa theory、Galois 变形、局部变形环），以及 Galois representations、ramification、local deformation ring 等算术几何核心工具；它以自守表示的 Galois 上同调研究 Bloch–Kato 猜想，这正是 Langlands 纲领与 Bloch–Kato 猜想交汇的典型场景。相关性强，但你的描述还涵盖 étale cohomology、p-adic Hodge theory（B_dR、B_cris）、abelian varieties、Diophantine geometry 等更广主题，这篇论文聚焦 GL₂ 自守侧与 Selmer 群、变形理论，匹配关键词较集中，属高相关但非覆盖全部方向：match_level 应为 high（而非仅 medium），因为 Selmer group、Bloch–Kato、modular forms、Galois representation、congruence modules 都是你关键词里的核心条目。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.629,
-          "score": 0.7,
-          "level": "medium",
-          "keyword_hits": [
-            "modular forms",
-            "ramification",
-            "Selmer group"
-          ]
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33361] Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Number Theory arXiv:2611.33361 (math) [Submitted on 24 Nov 2026] Title: Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms Authors: Chandrashekhar B. Khare , Stefan Patrikis View a PDF of the paper titled Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms, by Chandrashekhar B. Khare and Stefan Patrikis View PDF HTML (experimental) Abstract: Let $F$ be a totally real field and let $\\Pi$ be a regular algebraic cuspidal automorphic representation of $\\mathrm{GL}_2(\\mathbb A_F)$. Under the usual Taylor-Wiles residual irreducibility hypothesis, we prove the vanishing of the adjoint Bloch-Kato Selmer group with characteristic-zero coefficients and give an explicit upper bound for a corresponding Selmer group with divisible coefficients. The argument revisits Wiles's use of level raising at Taylor-Wiles primes. In place of freeness or almost freeness of automorphic cohomology over a Hecke algebra, we compare congruence modules at the original and auxiliary levels and control the part of the Hecke cotangent space detected by the automorphic module. This produces Galois cohomology classes with prescribed ramification at the auxiliary primes. The resulting bounds depend explicitly on congruence data at the original automorphic level and on torsion in cotangent spaces of local deformation rings. Subjects: Number Theory (math.NT) Cite as: arXiv:2611.33361 [math.NT] (or arXiv:2611.33361v1 [math.NT] for this version) https://doi.org/10.48550/arXiv.2611.33361 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Stefan Patrikis [ view email ] [v1] Tue, 24 Nov 2026 19:49:47 UTC (30 KB) Full-text links: Access Paper: View a PDF of the paper titled Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms, by Chandrashekhar B. Khare and Stefan Patrikis View PDF HTML (experimental) TeX Source view license Current browse context: math.NT < prev | next > new | recent | 2026-11 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33361",
-      "chinese_summary": {
-        "problem": "在全实域 F 上，对 GL₂(𝔸_F) 的正则代数尖点自守表示 Π，在 Taylor–Wiles 剩余不可约性假设下，证明其特征零系数伴随 Bloch–Kato Selmer 群消失，并给出可除系数对应 Selmer 群的显式上界。",
-        "method": "重新审视 Wiles 在 Taylor–Wiles 素处提升水平（level raising）的论证：不依赖自守上同调在 Hecke 代数上的自由性或几乎自由性，而是比较原水平与辅助水平处的同余模（congruence modules），并控制自守模所能检测到的 Hecke 余切空间部分。由此构造在辅助素处具有指定分歧（ramification）的 Galois 上同调类；最终上界显式依赖原自守水平的同余数据，以及局部变形环余切空间中挠（torsion）的部分。",
-        "innovation": "相对经典 Taylor–Wiles/Wiles 方法，用同余模比较与原水平、辅助水平的 congruence data 替代对自守上同调自由性的要求，使论证在缺乏几乎自由性的情形仍可运行；由此得到伴随 Bloch–Kato Selmer 群的定量上界，并显式追踪局部变形环余切空间中的挠部分，这是通常定性消失结果所不包含的算术信息。",
-        "evidence": "摘要仅给出理论性声明（特征零系数 Selmer 群消失、可除系数 Selmer 群显式上界），方法层面提到 level raising、congruence modules 与局部变形环余切空间挠控制；正文摘录仅为 arXiv 元数据，未见完整定理陈述、假设细节或证明步骤，亦无计算/实验证据，需阅读全文核验。",
-        "limitations": "摘要未明确 Taylor–Wiles 剩余不可约性假设的具体形式（如对 Π mod ℓ 的不可约性、ℓ 与 F 的关系、ℓ 是否分裂等），也未说明上界对 Hecke 代数中的非自由性、余切空间挠大小的依赖是否在实际可计算；是否覆盖非普通（non-ordinary）、非分裂情形、ℓ 与水平不互素、以及 ℓ=2 等边界情况需全文确认；所谓“显式上界”是纯理论表达，是否给出可算数值需核查。",
-        "why_relevant": "这篇论文直接落在你的关键词上：Hilbert modular forms（全实域上 GL₂ 的自守表示、modular forms、automorphic forms），adjoint Bloch–Kato Selmer group（Bloch–Kato conjecture、Selmer group），Taylor–Wiles 方法与 Hecke 代数、congruence modules、level raising（Iwasawa theory、Galois 变形、局部变形环），以及 Galois representations、ramification、local deformation ring 等算术几何核心工具；它以自守表示的 Galois 上同调研究 Bloch–Kato 猜想，这正是 Langlands 纲领与 Bloch–Kato 猜想交汇的典型场景。相关性强，但你的描述还涵盖 étale cohomology、p-adic Hodge theory（B_dR、B_cris）、abelian varieties、Diophantine geometry 等更广主题，这篇论文聚焦 GL₂ 自守侧与 Selmer 群、变形理论，匹配关键词较集中，属高相关但非覆盖全部方向：match_level 应为 high（而非仅 medium），因为 Selmer group、Bloch–Kato、modular forms、Galois representation、congruence modules 都是你关键词里的核心条目。"
-      },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
       "retained_from_previous_run": true
     },
     {
@@ -1409,7 +1290,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.37466v1",
@@ -3694,7 +3575,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.00111v1",
@@ -4086,145 +3967,6 @@
       },
       "first_seen_at": "2026-12-01T17:00:18.029113+00:00",
       "last_seen_at": "2026-12-01T17:00:18.029113+00:00",
-      "retained_from_previous_run": true
-    },
-    {
-      "id": "2611.33638v1",
-      "source": "arXiv",
-      "title": "Simple ordinary geometrically split abelian varieties over finite fields",
-      "authors": [
-        "S. A. Novoselov"
-      ],
-      "summary": "In this paper we provide a partial classification (necessary conditions) for all possible simple ordinary geometrically split abelian varieties over a finite field $\\mathbb{F}_q$. Let $A$ be such an abelian variety, i.e. $A$ is simple over $\\mathbb{F}_q$ and splits as $A \\sim B^s$ over $\\mathbb{F}_{q^d}$ for some simple abelian variety $B$. Assume that $d$ is a minimal extension degree over which $A$ splits and $B$ has a minimal field of definition (up to isogeny) $\\mathbb{F}_{q^e}\\subseteq \\mathbb{F}_{q^d}$. For dimension $2$, Howe and Zhu showed that the only possible degrees $d$ are $2$, $3$, $4$, and $6$. Moreover, for each such degree $d$, they provided explicit formulae expressing the isogeny invariant, namely the characteristic polynomial of the Frobenius endomorphism $χ_{A,q}$, in terms of the coeffients of $χ_{B,q}$. We extend this result to ordinary abelian varieties of higher dimension. For dimensions $3$--$10$, we provide complete lists of such varieties as components of the Weil restriction $W_{\\mathbb{F}_{q^d}/\\mathbb{F}_q}(B)$ together with all possible triples $(d, e, s)$ and restrictions on characteristic polynomial $χ_{A,q}$ of the form $χ_{A, q} \\mid χ_{V, q}$. Here, $V$ is a component of Weil restriction $W_{\\mathbb{F}_{q^d}/\\mathbb{F}_q}(B)$ containing $A$ as an isogeny factor and having explicit expression of the characteristic polynomial $χ_{V,q}$ in terms of coefficients of $χ_{B,q^e}$. For higher dimensions, we propose an algorithm for enumeration of all possible cases for a given dimension of $A$. We also provide an implementation of this algorithm.",
-      "published": "2026-11-25T02:07:28Z",
-      "updated": "2026-11-25T02:07:28Z",
-      "paper_url": "http://arxiv.org/abs/2611.33638v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33638v1",
-      "categories": [
-        "math.AG",
-        "math.NT"
-      ],
-      "seed_topic": "motivic_k_theory",
-      "matches": [
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.641,
-          "base_score": 0.593,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "medium",
-          "reason": "关键词命中：abelian variety、finite field、Frobenius；arXiv 分类重合：math.AG、math.NT；时效加分 +0.05",
-          "keyword_hits": [
-            "abelian variety",
-            "finite field",
-            "Frobenius"
-          ],
-          "llm_reason": "直接命中 abelian variety、finite field、Frobenius、isogeny、characteristic polynomial、Weil restriction 等关键词，属于有限域上阿贝尔簇的算术几何。若你的研究重点是 number fields、etale cohomology、$p$-adic Hodge theory、modular forms 或 L-functions，则这篇论文是相邻方向而非核心，需要人工复核具体用途。"
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.372,
-          "base_score": 0.324,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "关键词命中：variety；arXiv 分类重合：math.AG；时效加分 +0.05",
-          "keyword_hits": [
-            "variety"
-          ]
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.234,
-          "base_score": 0.186,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.05,
-          "base_score": 0.002,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "时效加分 +0.05",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "arithmetic_geometry",
-        "topic_name": "Arithmetic Geometry",
-        "score": 0.641,
-        "base_score": 0.593,
-        "bridge_bonus": 0.0,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.048,
-        "level": "medium",
-        "reason": "关键词命中：abelian variety、finite field、Frobenius；arXiv 分类重合：math.AG、math.NT；时效加分 +0.05",
-        "keyword_hits": [
-          "abelian variety",
-          "finite field",
-          "Frobenius"
-        ],
-        "llm_reason": "直接命中 abelian variety、finite field、Frobenius、isogeny、characteristic polynomial、Weil restriction 等关键词，属于有限域上阿贝尔簇的算术几何。若你的研究重点是 number fields、etale cohomology、$p$-adic Hodge theory、modular forms 或 L-functions，则这篇论文是相邻方向而非核心，需要人工复核具体用途。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.593,
-          "score": 0.641,
-          "level": "medium",
-          "keyword_hits": [
-            "abelian variety",
-            "finite field",
-            "Frobenius"
-          ]
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "base_score": 0.324,
-          "score": 0.372,
-          "level": "low",
-          "keyword_hits": [
-            "variety"
-          ]
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "base_score": 0.186,
-          "score": 0.234,
-          "level": "low",
-          "keyword_hits": []
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33638] Simple ordinary geometrically split abelian varieties over finite fields Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2611.33638 (math) [Submitted on 25 Nov 2026] Title: Simple ordinary geometrically split abelian varieties over finite fields Authors: S. A. Novoselov View a PDF of the paper titled Simple ordinary geometrically split abelian varieties over finite fields, by S. A. Novoselov View PDF HTML (experimental) Abstract: In this paper we provide a partial classification (necessary conditions) for all possible simple ordinary geometrically split abelian varieties over a finite field $\\mathbb{F}_q$. Let $A$ be such an abelian variety, i.e. $A$ is simple over $\\mathbb{F}_q$ and splits as $A \\sim B^s$ over $\\mathbb{F}_{q^d}$ for some simple abelian variety $B$. Assume that $d$ is a minimal extension degree over which $A$ splits and $B$ has a minimal field of definition (up to isogeny) $\\mathbb{F}_{q^e}\\subseteq \\mathbb{F}_{q^d}$. For dimension $2$, Howe and Zhu showed that the only possible degrees $d$ are $2$, $3$, $4$, and $6$. Moreover, for each such degree $d$, they provided explicit formulae expressing the isogeny invariant, namely the characteristic polynomial of the Frobenius endomorphism $\\chi_{A,q}$, in terms of the coeffients of $\\chi_{B,q}$. We extend this result to ordinary abelian varieties of higher dimension. For dimensions $3$--$10$, we provide complete lists of such varieties as components of the Weil restriction $W_{\\mathbb{F}_{q^d}/\\mathbb{F}_q}(B)$ together with all possible triples $(d, e, s)$ and restrictions on characteristic polynomial $\\chi_{A,q}$ of the form $\\chi_{A, q} \\mid \\chi_{V, q}$. Here, $V$ is a component of Weil restriction $W_{\\mathbb{F}_{q^d}/\\mathbb{F}_q}(B)$ containing $A$ as an isogeny factor and having explicit expression of the characteristic polynomial $\\chi_{V,q}$ in terms of coefficients of $\\chi_{B,q^e}$. For higher dimensions, we propose an algorithm for enumeration of all possible cases for a given dimension of $A$. We also provide an implementation of this algorithm. Subjects: Algebraic Geometry (math.AG) ; Number Theory (math.NT) Cite as: arXiv:2611.33638 [math.AG] (or arXiv:2611.33638v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2611.33638 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Semyon Novoselov [ view email ] [v1] Wed, 25 Nov 2026 02:07:28 UTC (27 KB) Full-text links: Access Paper: View a PDF of the paper titled Simple ordinary geometrically split abelian varieties over finite fields, by S. A. Novoselov View PDF HTML (experimental) TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-11 Change to browse by: math math.NT References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33638",
-      "chinese_summary": {
-        "problem": "论文要对有限域 $\\mathbb{F}_q$ 上简单、ordinary、几何分裂的阿贝尔簇给出部分分类（必要条件）：确定其最小分裂扩张次数 $d$、$B$ 的最小定义域次数 $e$、幂次 $s$，以及 Frobenius 特征多项式 $\\chi_{A,q}$ 所受约束。",
-        "method": "以 Weil 限制 $W_{\\mathbb{F}_{q^d}/\\mathbb{F}_q}(B)$ 的分量 $V$ 为框架，把 $A$ 视为其同源因子，并显式表达 $\\chi_{V,q}$ 与 $\\chi_{B,q^e}$ 系数的关系；再用 $\\chi_{A,q}\\mid\\chi_{V,q}$ 筛选可能情形。对维数 3–10 枚举所有可能三元组 $(d,e,s)$，并提出可用于更高维的枚举算法及实现。",
-        "innovation": "把 Howe–Zhu 关于二维情形的显式结果推广到高维 ordinary 阿贝尔簇；给出维数 3–10 的完整候选列表、所有可能三元组及特征多项式整除限制；提供高维情形的枚举算法和实现。",
-        "evidence": "摘要明确声称给出维数 3–10 的完整列表、所有可能 $(d,e,s)$、$\\chi_{A,q}\\mid\\chi_{V,q}$ 限制以及算法实现；但摘录未包含定理陈述、列表、证明或运行结果，需阅读全文核验。",
-        "limitations": "论文给出的是必要条件/部分分类，不是充分判别；结论依赖 ordinary 与几何分裂假设。高维算法的完整性、复杂度和实现正确性需看全文；摘要未涉及数域、$p$-adic Hodge 理论或 Galois 表示等更广主题。",
-        "why_relevant": "直接命中 abelian variety、finite field、Frobenius、isogeny、characteristic polynomial、Weil restriction 等关键词，属于有限域上阿贝尔簇的算术几何。若你的研究重点是 number fields、etale cohomology、$p$-adic Hodge theory、modular forms 或 L-functions，则这篇论文是相邻方向而非核心，需要人工复核具体用途。"
-      },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
       "retained_from_previous_run": true
     },
     {
@@ -5711,7 +5453,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.05892v1",
@@ -5845,7 +5587,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41079v1",
@@ -6517,7 +6259,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.02411v1",
@@ -7598,7 +7340,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.04433v1",
@@ -7712,124 +7454,6 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
-    },
-    {
-      "id": "2611.33781v1",
-      "source": "arXiv",
-      "title": "Murmurations in Short Intervals for Elliptic Curves Ordered by Height",
-      "authors": [
-        "Aarya J. Kumar"
-      ],
-      "summary": "Murmurations are the phenomenon, first observed by He, Lee, Oliver, and Pozdnyakov (2025), that the average value of $ε(E) a_p(E)$, the $p$-th $L$-function coefficient weighted by the root number, over elliptic curves of conductor in some range $N(E) \\in [N_1, N_2]$ seem to approximate a continuous, oscillating function. While murmurations have been proven for other families of $L$-functions (notably by Zubrilina (2025) for weight $k$ modular forms), the only unconditional murmuration formula for elliptic curves is a partial result by Sawin and Sutherland (2025) ordering by naive height instead of conductor. In this setting, murmurations appear by first averaging $ε(E) a_p(E)$ for a single curve over $p \\in (C_1, C_2)$ and then average over elliptic curves of bounded height. However, Sawin and Sutherland's results average $ε(E) a_n(E)$ over all of $\\mathbb{N}$ instead of a small interval $(C_1, C_2).$ In this work, we prove how small the interval $(C_1, C_2)$ can be taken while preserving the conclusion of Sawin and Sutherland's first murmuration formula (Proposition 7).",
-      "published": "2026-11-25T05:07:22Z",
-      "updated": "2026-11-25T05:07:22Z",
-      "paper_url": "http://arxiv.org/abs/2611.33781v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33781v1",
-      "categories": [
-        "math.NT"
-      ],
-      "seed_topic": "arithmetic_geometry",
-      "matches": [
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.6,
-          "base_score": 0.592,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.046,
-          "level": "medium",
-          "reason": "关键词命中：elliptic curve、modular forms、L-function；arXiv 分类重合：math.NT；arithmetic ↔ AG；时效加分 +0.05",
-          "keyword_hits": [
-            "elliptic curve",
-            "modular forms",
-            "L-function"
-          ],
-          "llm_reason": "论文直接涉及椭圆曲线、L 函数系数 a_p、根数 ε(E)、height 排序和模形式 murmuration，这些与算术几何中的椭圆曲线 L 函数及模形式研究有具体交集。但它主要属于解析数论/统计现象，不涉及 Galois 表示、etale cohomology、p-adic Hodge theory、Selmer 群等核心工具，因此属于中等相关，需要人工复核其方法是否对具体课题有借鉴价值。"
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.058,
-          "base_score": 0.0,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.046,
-          "level": "low",
-          "reason": "homotopy ↔ K-theory；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.058,
-          "base_score": 0.0,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.046,
-          "level": "low",
-          "reason": "arithmetic ↔ AG；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.058,
-          "base_score": 0.0,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.046,
-          "level": "low",
-          "reason": "homotopy ↔ K-theory；时效加分 +0.05",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "arithmetic_geometry",
-        "topic_name": "Arithmetic Geometry",
-        "score": 0.6,
-        "base_score": 0.592,
-        "bridge_bonus": 0.012,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.046,
-        "level": "medium",
-        "reason": "关键词命中：elliptic curve、modular forms、L-function；arXiv 分类重合：math.NT；arithmetic ↔ AG；时效加分 +0.05",
-        "keyword_hits": [
-          "elliptic curve",
-          "modular forms",
-          "L-function"
-        ],
-        "llm_reason": "论文直接涉及椭圆曲线、L 函数系数 a_p、根数 ε(E)、height 排序和模形式 murmuration，这些与算术几何中的椭圆曲线 L 函数及模形式研究有具体交集。但它主要属于解析数论/统计现象，不涉及 Galois 表示、etale cohomology、p-adic Hodge theory、Selmer 群等核心工具，因此属于中等相关，需要人工复核其方法是否对具体课题有借鉴价值。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.592,
-          "score": 0.65,
-          "level": "medium",
-          "keyword_hits": [
-            "elliptic curve",
-            "modular forms",
-            "L-function"
-          ]
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33781] Murmurations in Short Intervals for Elliptic Curves Ordered by Height Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Number Theory arXiv:2611.33781 (math) [Submitted on 25 Nov 2026] Title: Murmurations in Short Intervals for Elliptic Curves Ordered by Height Authors: Aarya J. Kumar View a PDF of the paper titled Murmurations in Short Intervals for Elliptic Curves Ordered by Height, by Aarya J. Kumar View PDF HTML (experimental) Abstract: Murmurations are the phenomenon, first observed by He, Lee, Oliver, and Pozdnyakov (2025), that the average value of $\\epsilon(E) a_p(E)$, the $p$-th $L$-function coefficient weighted by the root number, over elliptic curves of conductor in some range $N(E) \\in [N_1, N_2]$ seem to approximate a continuous, oscillating function. While murmurations have been proven for other families of $L$-functions (notably by Zubrilina (2025) for weight $k$ modular forms), the only unconditional murmuration formula for elliptic curves is a partial result by Sawin and Sutherland (2025) ordering by naive height instead of conductor. In this setting, murmurations appear by first averaging $\\epsilon(E) a_p(E)$ for a single curve over $p \\in (C_1, C_2)$ and then average over elliptic curves of bounded height. However, Sawin and Sutherland's results average $\\epsilon(E) a_n(E)$ over all of $\\mathbb{N}$ instead of a small interval $(C_1, C_2).$ In this work, we prove how small the interval $(C_1, C_2)$ can be taken while preserving the conclusion of Sawin and Sutherland's first murmuration formula (Proposition 7). Comments: 26 pages, 1 figure. Comments welcome Subjects: Number Theory (math.NT) Cite as: arXiv:2611.33781 [math.NT] (or arXiv:2611.33781v1 [math.NT] for this version) https://doi.org/10.48550/arXiv.2611.33781 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Aarya Kumar [ view email ] [v1] Wed, 25 Nov 2026 05:07:22 UTC (54 KB) Full-text links: Access Paper: View a PDF of the paper titled Murmurations in Short Intervals for Elliptic Curves Ordered by Height, by Aarya J. Kumar View PDF HTML (experimental) TeX Source view license Current browse context: math.NT < prev | next > new | recent | 2026-11 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33781",
-      "chinese_summary": {
-        "problem": "论文要确定：在按 naive height 排序的椭圆曲线族中，Sawin–Sutherland 的第一条无条件 murmuration 公式把 ε(E)a_n(E) 对全部 n 的平均改为对短区间 (C1,C2) 的平均后，该区间最小可以取到多小仍保持结论成立。",
-        "method": "在 Sawin–Sutherland 按 height 排序的椭圆曲线 murmuration 框架下，将原先对 ε(E)a_n(E) 在全部自然数上的平均细化为对短区间 (C1,C2) 的平均，并证明相应的区间长度阈值，使第一 murmuration 公式的结论仍成立（摘要指向 Proposition 7）。摘要和摘录未展开具体解析估计、误差项或所用引理，方法细节需阅读全文核验。",
-        "innovation": "把椭圆曲线上唯一无条件 murmuration 结果从对所有 n 的平均推进到短区间平均；定量给出区间 (C1,C2) 可缩小到何种程度仍保持原结论；仍采用 naive height 排序，而非 conductor 排序，直接衔接 Sawin–Sutherland 的既有框架。",
-        "evidence": "摘要明确声称证明了短区间可取得多小以保持 Sawin–Sutherland 第一 murmuration 公式的结论，并提到 Proposition 7；论文为 26 页、1 图。除此之外，摘录未给出具体定理陈述、误差界、数值实验或图表内容，证据细节不足。",
-        "limitations": "需要全文确认区间长度阈值对 height、素数区间端点、误差项和一致性条件的依赖；是否依赖未陈述的假设、是否能推广到 conductor 排序、图中数值验证支持程度如何，摘要均未说明。方法的技术核心和证明完整性也需阅读全文核验。",
-        "why_relevant": "论文直接涉及椭圆曲线、L 函数系数 a_p、根数 ε(E)、height 排序和模形式 murmuration，这些与算术几何中的椭圆曲线 L 函数及模形式研究有具体交集。但它主要属于解析数论/统计现象，不涉及 Galois 表示、etale cohomology、p-adic Hodge theory、Selmer 群等核心工具，因此属于中等相关，需要人工复核其方法是否对具体课题有借鉴价值。"
-      },
-      "first_seen_at": "2026-11-27T09:25:23.752579+00:00",
-      "last_seen_at": "2026-11-27T09:25:23.752579+00:00",
       "retained_from_previous_run": true
     },
     {
@@ -8167,272 +7791,6 @@
       },
       "first_seen_at": "2026-11-28T08:40:15.884900+00:00",
       "last_seen_at": "2026-11-28T08:40:15.884900+00:00",
-      "retained_from_previous_run": true
-    },
-    {
-      "id": "2611.33491v1",
-      "source": "arXiv",
-      "title": "Primitive Collections for Klyachko Varieties",
-      "authors": [
-        "Nicole Lemire",
-        "Jason Palombaro"
-      ],
-      "summary": "Klyachko introduced a family of $S_m\\times S_n$-invariant toric Gorenstein Fano varieties, $X_{mn}$, with connections to representation theory, algebraic groups, and graph theory. He focused on the case in which $m$ and $n$ are coprime, for which $X_{mn}$ are smooth, and hence Fano. Klyachko and Voskresenskii later proved that all forms of $X_{mn}$ are stably rational when $m, n$ are coprime, and that all forms of $X_{mn}$ are rational when $n$ is congruent to 1 modulo $m$. In the same paper, they classified centrally symmetric toric Fano varieties as products of projective lines and generalized del Pezzo varieties, $X_{2,2k+1}$. For this reason, the special case of generalized del Pezzo varieties are frequently studied. For example, Ballard, Duncan, and McFadden proved that the bounded derived category of generalized del Pezzo varieties has a full exceptional collection of line bundles. An understanding of the maximal cones and primitive collections of the fan associated to $X_{2,2k+1}$ is crucial in their construction. In this paper, we focus on the Klyachko varieties $X_{mn}$ in the case in which $n$ is congruent to 1 modulo $m$. We determine a description of the maximal cones and primitive collections for the associated fan. We also determine a description of their cohomology ring and some stability results on the $S_m\\times S_n$-orbits of maximal cones and primitive collections for $X_{mn}$.",
-      "published": "2026-11-24T22:14:47Z",
-      "updated": "2026-11-24T22:14:47Z",
-      "paper_url": "http://arxiv.org/abs/2611.33491v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33491v1",
-      "categories": [
-        "math.AG"
-      ],
-      "seed_topic": "motivic_k_theory",
-      "matches": [
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.589,
-          "base_score": 0.541,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "medium",
-          "reason": "关键词命中：line bundle、Spec、Proj；arXiv 分类重合：math.AG；时效加分 +0.05",
-          "keyword_hits": [
-            "line bundle",
-            "Spec",
-            "Proj"
-          ],
-          "llm_reason": "与 algebraic geometry 大类以及 toric geometry、Fano variety、line bundle、cohomology ring 相关；论文的 primitive collections 和线丛例外序列背景可连接到线丛、上同调与导出范畴研究。但它不是 schemes、morphisms、sheaves、moduli 或 derived AG 的核心问题，属于环面几何专题，需要人工复核是否贴合具体课题。"
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.254,
-          "base_score": 0.194,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；homotopy ↔ K-theory；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.246,
-          "base_score": 0.198,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.072,
-          "base_score": 0.012,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "homotopy ↔ K-theory；时效加分 +0.05",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "algebraic_geometry",
-        "topic_name": "Algebraic Geometry",
-        "score": 0.589,
-        "base_score": 0.541,
-        "bridge_bonus": 0.0,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.048,
-        "level": "medium",
-        "reason": "关键词命中：line bundle、Spec、Proj；arXiv 分类重合：math.AG；时效加分 +0.05",
-        "keyword_hits": [
-          "line bundle",
-          "Spec",
-          "Proj"
-        ],
-        "llm_reason": "与 algebraic geometry 大类以及 toric geometry、Fano variety、line bundle、cohomology ring 相关；论文的 primitive collections 和线丛例外序列背景可连接到线丛、上同调与导出范畴研究。但它不是 schemes、morphisms、sheaves、moduli 或 derived AG 的核心问题，属于环面几何专题，需要人工复核是否贴合具体课题。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "base_score": 0.541,
-          "score": 0.589,
-          "level": "medium",
-          "keyword_hits": [
-            "line bundle",
-            "Spec",
-            "Proj"
-          ]
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "base_score": 0.194,
-          "score": 0.254,
-          "level": "low",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.198,
-          "score": 0.246,
-          "level": "low",
-          "keyword_hits": []
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33491] Primitive Collections for Klyachko Varieties Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2611.33491 (math) [Submitted on 24 Nov 2026] Title: Primitive Collections for Klyachko Varieties Authors: Nicole Lemire , Jason Palombaro View a PDF of the paper titled Primitive Collections for Klyachko Varieties, by Nicole Lemire and 1 other authors View PDF HTML (experimental) Abstract: Klyachko introduced a family of $S_m\\times S_n$-invariant toric Gorenstein Fano varieties, $X_{mn}$, with connections to representation theory, algebraic groups, and graph theory. He focused on the case in which $m$ and $n$ are coprime, for which $X_{mn}$ are smooth, and hence Fano. Klyachko and Voskresenskii later proved that all forms of $X_{mn}$ are stably rational when $m, n$ are coprime, and that all forms of $X_{mn}$ are rational when $n$ is congruent to 1 modulo $m$. In the same paper, they classified centrally symmetric toric Fano varieties as products of projective lines and generalized del Pezzo varieties, $X_{2,2k+1}$. For this reason, the special case of generalized del Pezzo varieties are frequently studied. For example, Ballard, Duncan, and McFadden proved that the bounded derived category of generalized del Pezzo varieties has a full exceptional collection of line bundles. An understanding of the maximal cones and primitive collections of the fan associated to $X_{2,2k+1}$ is crucial in their construction. In this paper, we focus on the Klyachko varieties $X_{mn}$ in the case in which $n$ is congruent to 1 modulo $m$. We determine a description of the maximal cones and primitive collections for the associated fan. We also determine a description of their cohomology ring and some stability results on the $S_m\\times S_n$-orbits of maximal cones and primitive collections for $X_{mn}$. Comments: 27 pages. Comments welcome Subjects: Algebraic Geometry (math.AG) MSC classes: 14M25 (Primary), 52B20 (Secondary) Cite as: arXiv:2611.33491 [math.AG] (or arXiv:2611.33491v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2611.33491 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Nicole Lemire [ view email ] [v1] Tue, 24 Nov 2026 22:14:47 UTC (22 KB) Full-text links: Access Paper: View a PDF of the paper titled Primitive Collections for Klyachko Varieties, by Nicole Lemire and 1 other authors View PDF HTML (experimental) TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-11 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33491",
-      "chinese_summary": {
-        "problem": "论文要在 n ≡ 1 (mod m) 的情形下，描述 Klyachko 簇 X_{mn} 所对应扇的极大锥与 primitive collections，并给出其上同调环以及 S_m×S_n 作用在极大锥和 primitive collections 轨道上的稳定性结果。",
-        "method": "在环面几何框架下，对 X_{mn} 的扇进行组合分析，刻画极大锥和 primitive collections；在此基础上描述上同调环，并利用 S_m×S_n 对称性分析相关轨道的稳定性。摘要未给出证明细节和具体计算流程。",
-        "innovation": "把此前对广义 del Pezzo 簇 X_{2,2k+1} 的扇与 primitive collections 研究推广到 n≡1 mod m 的 Klyachko 簇 X_{mn}；同时给出这些簇的上同调环描述以及 S_m×S_n 轨道层面的稳定性结论，可能为线丛完全例外序列的构造提供组合输入。",
-        "evidence": "摘要声明得到了极大锥、primitive collections、上同调环和轨道稳定性的描述；属于理论结果，没有实验证据，且摘要未提供定理编号、证明或具体公式，需查全文核验。",
-        "limitations": "仅处理 n≡1 mod m 的特殊情形；摘要未说明是否覆盖 m,n 互素的光滑 Fano 情形、上同调环描述的显式程度、稳定性结论的适用范围，以及与例外序列构造的直接联系需读全文确认。",
-        "why_relevant": "与 algebraic geometry 大类以及 toric geometry、Fano variety、line bundle、cohomology ring 相关；论文的 primitive collections 和线丛例外序列背景可连接到线丛、上同调与导出范畴研究。但它不是 schemes、morphisms、sheaves、moduli 或 derived AG 的核心问题，属于环面几何专题，需要人工复核是否贴合具体课题。"
-      },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "retained_from_previous_run": true
-    },
-    {
-      "id": "2611.33771v1",
-      "source": "arXiv",
-      "title": "Semiorthogonal decompositions of limit categories for symmetric stacks",
-      "authors": [
-        "Yukinobu Toda"
-      ],
-      "summary": "In our earlier work with Tudor Padurariu, we introduced the notion of limit categories for derived stacks with self-dual cotangent complexes and used them to formulate the Dolbeault geometric Langlands conjecture. In this paper, we generalize the notion of limit categories to a broader class of derived stacks, which we call symmetric stacks. One of the motivations for this generalization is to formulate Dolbeault geometric Langlands-type correspondences for a broader class of moduli stacks. We establish several fundamental properties of limit categories for symmetric stacks, including compact generation, the existence of semiorthogonal decompositions, functoriality, and a Kunneth formula. In a companion paper, we apply the results of this paper to formulate a Dolbeault geometric Langlands-type conjecture for moduli stacks of sheaves on smooth surfaces with nef anticanonical divisors.",
-      "published": "2026-11-25T04:55:36Z",
-      "updated": "2026-11-25T04:55:36Z",
-      "paper_url": "http://arxiv.org/abs/2611.33771v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33771v1",
-      "categories": [
-        "math.AG"
-      ],
-      "seed_topic": "motivic_k_theory",
-      "matches": [
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.583,
-          "base_score": 0.511,
-          "bridge_bonus": 0.024,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "medium",
-          "reason": "关键词命中：derived stack、moduli stack；arXiv 分类重合：math.AG；AG ↔ homotopy；AG ↔ homotopy / arithmetic；时效加分 +0.05",
-          "keyword_hits": [
-            "derived stack",
-            "moduli stack"
-          ],
-          "llm_reason": "论文直接涉及 algebraic stacks、moduli stacks、derived stacks、higher/derived algebraic geometry 以及光滑曲面上的 sheaves 模栈，与你的关键词 derived algebraic geometry、algebraic stack、moduli stack、derived stack 高度对应；但它侧重导出范畴/半正交分解与几何 Langlands，不直接处理 scheme、divisor、intersection theory 等经典核心主题，因此属于方向相关但需人工复核具体技术相关性的中等匹配。"
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.251,
-          "base_score": 0.191,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；homotopy ↔ K-theory；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.25,
-          "base_score": 0.19,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；AG ↔ homotopy / arithmetic；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.095,
-          "base_score": 0.011,
-          "bridge_bonus": 0.036,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "AG ↔ homotopy；AG ↔ homotopy / arithmetic；homotopy ↔ K-theory；时效加分 +0.05",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "algebraic_geometry",
-        "topic_name": "Algebraic Geometry",
-        "score": 0.583,
-        "base_score": 0.511,
-        "bridge_bonus": 0.024,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.048,
-        "level": "medium",
-        "reason": "关键词命中：derived stack、moduli stack；arXiv 分类重合：math.AG；AG ↔ homotopy；AG ↔ homotopy / arithmetic；时效加分 +0.05",
-        "keyword_hits": [
-          "derived stack",
-          "moduli stack"
-        ],
-        "llm_reason": "论文直接涉及 algebraic stacks、moduli stacks、derived stacks、higher/derived algebraic geometry 以及光滑曲面上的 sheaves 模栈，与你的关键词 derived algebraic geometry、algebraic stack、moduli stack、derived stack 高度对应；但它侧重导出范畴/半正交分解与几何 Langlands，不直接处理 scheme、divisor、intersection theory 等经典核心主题，因此属于方向相关但需人工复核具体技术相关性的中等匹配。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "base_score": 0.511,
-          "score": 0.583,
-          "level": "medium",
-          "keyword_hits": [
-            "derived stack",
-            "moduli stack"
-          ]
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "base_score": 0.191,
-          "score": 0.251,
-          "level": "low",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.19,
-          "score": 0.25,
-          "level": "low",
-          "keyword_hits": []
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33771] Semiorthogonal decompositions of limit categories for symmetric stacks Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2611.33771 (math) [Submitted on 25 Nov 2026] Title: Semiorthogonal decompositions of limit categories for symmetric stacks Authors: Yukinobu Toda View a PDF of the paper titled Semiorthogonal decompositions of limit categories for symmetric stacks, by Yukinobu Toda View PDF Abstract: In our earlier work with Tudor Padurariu, we introduced the notion of limit categories for derived stacks with self-dual cotangent complexes and used them to formulate the Dolbeault geometric Langlands conjecture. In this paper, we generalize the notion of limit categories to a broader class of derived stacks, which we call symmetric stacks. One of the motivations for this generalization is to formulate Dolbeault geometric Langlands-type correspondences for a broader class of moduli stacks. We establish several fundamental properties of limit categories for symmetric stacks, including compact generation, the existence of semiorthogonal decompositions, functoriality, and a Kunneth formula. In a companion paper, we apply the results of this paper to formulate a Dolbeault geometric Langlands-type conjecture for moduli stacks of sheaves on smooth surfaces with nef anticanonical divisors. Comments: 52 pages Subjects: Algebraic Geometry (math.AG) MSC classes: 14F08, 14A30, 14D23 Cite as: arXiv:2611.33771 [math.AG] (or arXiv:2611.33771v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2611.33771 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Yukinobu Toda [ view email ] [v1] Wed, 25 Nov 2026 04:55:36 UTC (50 KB) Full-text links: Access Paper: View a PDF of the paper titled Semiorthogonal decompositions of limit categories for symmetric stacks, by Yukinobu Toda View PDF TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-11 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33771",
-      "chinese_summary": {
-        "problem": "论文要把先前针对具有自对偶余切复形的导出栈引入的 limit categories，推广到更广的 symmetric stacks，并为更一般的模栈建立 Dolbeault 几何 Langlands 型对应所需的基础理论。",
-        "method": "核心是在导出栈及其导出范畴层面定义/研究 symmetric stacks 的 limit categories，并证明其基本性质，包括紧生成、半正交分解、函子性以及 Künneth 公式；技术组件主要涉及导出栈、导出范畴、半正交分解与模栈上的范畴构造。",
-        "innovation": "相对作者先前与 Padurariu 的工作，主要创新是将 limit categories 从自对偶余切复形的导出栈推广到 symmetric stacks；系统建立该类 limit categories 的紧生成、半正交分解、函子性和 Künneth 公式等基础性质；并指向对更广模栈表述 Dolbeault 几何 Langlands 型对应的应用。",
-        "evidence": "摘要给出的是理论性结果：limit categories 对 symmetric stacks 的推广，以及紧生成、半正交分解、函子性、Künneth 公式等性质；并说明伴随论文将用于光滑曲面上的 nef 反规范除子的 sheaves 模栈。没有实验证据。",
-        "limitations": "摘要未给出 symmetric stacks 的精确定义、所需假设、与自对偶余切复形条件的精确关系，也未说明半正交分解的具体形式与例子；需要阅读全文确认其与经典代数几何对象（如 scheme、divisor、intersection theory）的直接联系，以及模栈例子的可验证性。",
-        "why_relevant": "论文直接涉及 algebraic stacks、moduli stacks、derived stacks、higher/derived algebraic geometry 以及光滑曲面上的 sheaves 模栈，与你的关键词 derived algebraic geometry、algebraic stack、moduli stack、derived stack 高度对应；但它侧重导出范畴/半正交分解与几何 Langlands，不直接处理 scheme、divisor、intersection theory 等经典核心主题，因此属于方向相关但需人工复核具体技术相关性的中等匹配。"
-      },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
       "retained_from_previous_run": true
     },
     {
@@ -9204,137 +8562,6 @@
       "retained_from_previous_run": true
     },
     {
-      "id": "2611.33778v1",
-      "source": "arXiv",
-      "title": "The Dolbeault geometric Langlands-type conjecture for smooth surfaces",
-      "authors": [
-        "Yukinobu Toda"
-      ],
-      "summary": "Using a general theory of limit categories for symmetric stacks, we construct their semiorthogonal decompositions for moduli stacks of pure one-dimensional coherent sheaves on smooth surfaces with nef anti-canonical divisors. The components of these semiorthogonal decompositions are quasi-BPS categories associated with the corresponding local Calabi--Yau threefolds. By comparing these semiorthogonal decompositions with those of dg-categories of coherent sheaves on moduli stacks of semistable sheaves, we propose a Dolbeault geometric Langlands-type conjecture for surfaces, generalizing the Dolbeault geometric Langlands conjecture for $\\GL_r$-Higgs bundles. Our conjecture includes a correspondence for Higgs bundles twisted by sufficiently ample line bundles on curves. We discuss examples and construct Hecke actions on limit categories and, under certain conditions, on quasi-BPS categories. For symplectic surfaces, these actions are expected to provide a categorical lift of the corresponding Hecke operators on BPS cohomology constructed by Davison--Hennecart--Kinjo--Schiffmann--Vasserot.",
-      "published": "2026-11-25T05:02:08Z",
-      "updated": "2026-11-25T05:02:08Z",
-      "paper_url": "http://arxiv.org/abs/2611.33778v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33778v1",
-      "categories": [
-        "math.AG"
-      ],
-      "seed_topic": "motivic_k_theory",
-      "matches": [
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.573,
-          "base_score": 0.513,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "medium",
-          "reason": "关键词命中：moduli stack、line bundle；arXiv 分类重合：math.AG；AG ↔ homotopy / arithmetic；时效加分 +0.05",
-          "keyword_hits": [
-            "moduli stack",
-            "line bundle"
-          ],
-          "llm_reason": "论文直接涉及 moduli stacks of coherent sheaves、semistable sheaves、line bundle、smooth surfaces、dg-categories 和 semiorthogonal decompositions，与你研究方向中的 moduli spaces、algebraic stacks、coherent sheaf、line bundle 等关键词有明确交集。但它主要面向几何 Langlands、BPS 范畴和导出范畴，而非 scheme 态射、除子或相交理论等经典核心；若你的具体课题偏经典代数几何，需要人工复核其技术工具是否可迁移。"
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.254,
-          "base_score": 0.194,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；AG ↔ homotopy / arithmetic；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.236,
-          "base_score": 0.188,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AG；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.072,
-          "base_score": 0.012,
-          "bridge_bonus": 0.012,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "AG ↔ homotopy / arithmetic；时效加分 +0.05",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "algebraic_geometry",
-        "topic_name": "Algebraic Geometry",
-        "score": 0.573,
-        "base_score": 0.513,
-        "bridge_bonus": 0.012,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.048,
-        "level": "medium",
-        "reason": "关键词命中：moduli stack、line bundle；arXiv 分类重合：math.AG；AG ↔ homotopy / arithmetic；时效加分 +0.05",
-        "keyword_hits": [
-          "moduli stack",
-          "line bundle"
-        ],
-        "llm_reason": "论文直接涉及 moduli stacks of coherent sheaves、semistable sheaves、line bundle、smooth surfaces、dg-categories 和 semiorthogonal decompositions，与你研究方向中的 moduli spaces、algebraic stacks、coherent sheaf、line bundle 等关键词有明确交集。但它主要面向几何 Langlands、BPS 范畴和导出范畴，而非 scheme 态射、除子或相交理论等经典核心；若你的具体课题偏经典代数几何，需要人工复核其技术工具是否可迁移。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "base_score": 0.513,
-          "score": 0.573,
-          "level": "medium",
-          "keyword_hits": [
-            "moduli stack",
-            "line bundle"
-          ]
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.194,
-          "score": 0.254,
-          "level": "low",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "base_score": 0.188,
-          "score": 0.236,
-          "level": "low",
-          "keyword_hits": []
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33778] The Dolbeault geometric Langlands-type conjecture for smooth surfaces Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2611.33778 (math) [Submitted on 25 Nov 2026] Title: The Dolbeault geometric Langlands-type conjecture for smooth surfaces Authors: Yukinobu Toda View a PDF of the paper titled The Dolbeault geometric Langlands-type conjecture for smooth surfaces, by Yukinobu Toda View PDF HTML (experimental) Abstract: Using a general theory of limit categories for symmetric stacks, we construct their semiorthogonal decompositions for moduli stacks of pure one-dimensional coherent sheaves on smooth surfaces with nef anti-canonical divisors. The components of these semiorthogonal decompositions are quasi-BPS categories associated with the corresponding local Calabi--Yau threefolds. By comparing these semiorthogonal decompositions with those of dg-categories of coherent sheaves on moduli stacks of semistable sheaves, we propose a Dolbeault geometric Langlands-type conjecture for surfaces, generalizing the Dolbeault geometric Langlands conjecture for $\\GL_r$-Higgs bundles. Our conjecture includes a correspondence for Higgs bundles twisted by sufficiently ample line bundles on curves. We discuss examples and construct Hecke actions on limit categories and, under certain conditions, on quasi-BPS categories. For symplectic surfaces, these actions are expected to provide a categorical lift of the corresponding Hecke operators on BPS cohomology constructed by Davison--Hennecart--Kinjo--Schiffmann--Vasserot. Comments: 52 pages Subjects: Algebraic Geometry (math.AG) MSC classes: 14D24, 14F08, 14D20, 14J60 Cite as: arXiv:2611.33778 [math.AG] (or arXiv:2611.33778v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2611.33778 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Yukinobu Toda [ view email ] [v1] Wed, 25 Nov 2026 05:02:08 UTC (46 KB) Full-text links: Access Paper: View a PDF of the paper titled The Dolbeault geometric Langlands-type conjecture for smooth surfaces, by Yukinobu Toda View PDF HTML (experimental) TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-11 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33778",
-      "chinese_summary": {
-        "problem": "论文要在光滑曲面（反典范除子 nef）上，为纯一维相干层的模栈构造 limit categories 的半正交分解，并据此提出曲面版本的 Dolbeault 型几何 Langlands 猜想，推广 GL_r-Higgs 丛的相应猜想。",
-        "method": "核心工具是对称栈的 limit categories 一般理论，以及对模栈的半正交分解。作者将这些分解的分量与相应局部 Calabi--Yau 三维簇的 quasi-BPS categories 对应，并与半稳定层模栈上相干层 dg-category 的半正交分解比较；同时构造 limit categories 及特定条件下的 quasi-BPS categories 上的 Hecke 作用。",
-        "innovation": "具体创新包括：为光滑曲面上纯一维相干层模栈建立 limit category 的半正交分解，并将其分量识别为 quasi-BPS categories；提出曲面 Dolbeault 几何 Langlands 型猜想，覆盖曲线情形中由充分 ample 线丛扭变的 Higgs 丛对应；构造 Hecke 作用，并指出在 symplectic 曲面上可望给出 BPS 上同调 Hecke 算子的范畴提升。",
-        "evidence": "摘要中可核验的是理论构造与猜想陈述：半正交分解、与半稳定层模栈 dg-category 分解的比较、Dolbeault 型猜想、例子讨论以及 Hecke 作用的构造。摘要未给出具体定理编号、完整假设或证明细节，因此证据以全文为准，当前只能确认作者声称了这些理论结果。",
-        "limitations": "需要阅读全文确认：limit categories 与对称栈理论的具体适用范围；nef 反典范与光滑曲面假设是否必要；quasi-BPS categories 的识别和 Hecke 作用成立所需条件；猜想与曲线 ample 扭变 Higgs 丛对应的精确表述；以及与经典代数几何核心主题（如 scheme 态射、除子、相交理论）的实际关联强度。",
-        "why_relevant": "论文直接涉及 moduli stacks of coherent sheaves、semistable sheaves、line bundle、smooth surfaces、dg-categories 和 semiorthogonal decompositions，与你研究方向中的 moduli spaces、algebraic stacks、coherent sheaf、line bundle 等关键词有明确交集。但它主要面向几何 Langlands、BPS 范畴和导出范畴，而非 scheme 态射、除子或相交理论等经典核心；若你的具体课题偏经典代数几何，需要人工复核其技术工具是否可迁移。"
-      },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "retained_from_previous_run": true
-    },
-    {
       "id": "2612.05177v1",
       "source": "arXiv",
       "title": "Rubin's conjecture at the prime 2",
@@ -9458,7 +8685,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41615v1",
@@ -13064,133 +12291,6 @@
       "retained_from_previous_run": true
     },
     {
-      "id": "2611.33663v1",
-      "source": "arXiv",
-      "title": "Graded Monoidal Categories and Internalization",
-      "authors": [
-        "Bryce Goldman"
-      ],
-      "summary": "In stable homotopy theory, there are a variety of ways to construct a point-set level smash product of spectra, each with its own advantages and limitations. These constructions often involve internalizing some graded external product. In this paper, we aim to formalize this process through a general categorical framework, providing a common language for these constructions. We propose a general theory for internalizing a graded monoidal product, investigate its 2-categorical properties, and use this framework to recover both Day convolution and the smash product of $S$-modules.",
-      "published": "2026-11-25T02:27:07Z",
-      "updated": "2026-11-25T02:27:07Z",
-      "paper_url": "http://arxiv.org/abs/2611.33663v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33663v1",
-      "categories": [
-        "math.CT",
-        "math.AT"
-      ],
-      "seed_topic": "motivic_k_theory",
-      "matches": [
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.514,
-          "base_score": 0.371,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.043,
-          "level": "medium",
-          "reason": "关键词命中：stable homotopy theory；arXiv 分类重合：math.AT；时效加分 +0.04",
-          "keyword_hits": [
-            "stable homotopy theory"
-          ],
-          "llm_reason": "论文直接涉及 stable homotopy theory 中谱的 smash product，并处理 monoidal category、Day convolution 与 S-模等与稳定同伦基础相关的结构；它匹配“spectrum”“stable homotopy theory”“monoidal category”等关键词。但核心是范畴论形式化，而非模型范畴/无穷范畴或谱序列计算，若关注 infinity category、model category 或具体同伦群计算，需要人工复核其框架是否可直接使用。"
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.288,
-          "base_score": 0.245,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.043,
-          "level": "low",
-          "reason": "关键词命中：variety、Spec；时效加分 +0.04",
-          "keyword_hits": [
-            "variety",
-            "Spec"
-          ]
-        },
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.17,
-          "base_score": 0.127,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.043,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AT；时效加分 +0.04",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.049,
-          "base_score": 0.006,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.043,
-          "level": "low",
-          "reason": "时效加分 +0.04",
-          "keyword_hits": []
-        }
-      ],
-      "best_match": {
-        "topic_id": "homotopy_theory",
-        "topic_name": "Homotopy Theory",
-        "score": 0.514,
-        "base_score": 0.371,
-        "bridge_bonus": 0.0,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.043,
-        "level": "medium",
-        "reason": "关键词命中：stable homotopy theory；arXiv 分类重合：math.AT；时效加分 +0.04",
-        "keyword_hits": [
-          "stable homotopy theory"
-        ],
-        "llm_reason": "论文直接涉及 stable homotopy theory 中谱的 smash product，并处理 monoidal category、Day convolution 与 S-模等与稳定同伦基础相关的结构；它匹配“spectrum”“stable homotopy theory”“monoidal category”等关键词。但核心是范畴论形式化，而非模型范畴/无穷范畴或谱序列计算，若关注 infinity category、model category 或具体同伦群计算，需要人工复核其框架是否可直接使用。"
-      },
-      "top_labels": [
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "base_score": 0.371,
-          "score": 0.414,
-          "level": "low",
-          "keyword_hits": [
-            "stable homotopy theory"
-          ]
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "base_score": 0.245,
-          "score": 0.288,
-          "level": "low",
-          "keyword_hits": [
-            "variety",
-            "Spec"
-          ]
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "fulltext_excerpt": "[2611.33663] Graded Monoidal Categories and Internalization Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Category Theory arXiv:2611.33663 (math) [Submitted on 25 Nov 2026] Title: Graded Monoidal Categories and Internalization Authors: Bryce Goldman View a PDF of the paper titled Graded Monoidal Categories and Internalization, by Bryce Goldman View PDF HTML (experimental) Abstract: In stable homotopy theory, there are a variety of ways to construct a point-set level smash product of spectra, each with its own advantages and limitations. These constructions often involve internalizing some graded external product. In this paper, we aim to formalize this process through a general categorical framework, providing a common language for these constructions. We propose a general theory for internalizing a graded monoidal product, investigate its 2-categorical properties, and use this framework to recover both Day convolution and the smash product of $S$-modules. Comments: 35 pages Subjects: Category Theory (math.CT) ; Algebraic Topology (math.AT) MSC classes: 18M05 (Primary) 55P42 (Secondary) Cite as: arXiv:2611.33663 [math.CT] (or arXiv:2611.33663v1 [math.CT] for this version) https://doi.org/10.48550/arXiv.2611.33663 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Bryce Goldman [ view email ] [v1] Wed, 25 Nov 2026 02:27:07 UTC (32 KB) Full-text links: Access Paper: View a PDF of the paper titled Graded Monoidal Categories and Internalization, by Bryce Goldman View PDF HTML (experimental) TeX Source view license Current browse context: math.CT < prev | next > new | recent | 2026-11 Change to browse by: math math.AT References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
-      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.33663",
-      "chinese_summary": {
-        "problem": "稳定同伦论中谱的点集层面 smash product 有多种构造，各有优劣；论文试图用统一的范畴论框架形式化“将分次外积内化”的过程，为这些构造提供共同语言。",
-        "method": "作者提出内化分次幺半积的一般理论，考察其 2-范畴性质，并用该框架统一刻画具体构造；摘要明确称可恢复 Day convolution 与 S-模的 smash product 两个例子。",
-        "innovation": "主要创新是把谱的多种点集 smash product 构造抽象为分次幺半积的内化问题，并给出带有 2-范畴性质的一般理论；同时将 Day convolution 和 S-模 smash product 纳入同一框架，强调共同结构而非单个构造。",
-        "evidence": "证据主要为理论性：摘要声明建立一般理论、研究 2-范畴性质，并恢复 Day convolution 与 S-模 smash product；未给出实验或具体定理陈述，需阅读全文核验条件、证明与适用范围。",
-        "limitations": "需要确认该框架与模型范畴、无穷范畴、monoidal model category/operadic 方法的关系，是否保持同伦相干性，以及“恢复 S-模 smash product”所需的具体假设和比较定理；摘要未说明对稳定同伦群、谱序列或广义上同调计算是否有直接应用。",
-        "why_relevant": "论文直接涉及 stable homotopy theory 中谱的 smash product，并处理 monoidal category、Day convolution 与 S-模等与稳定同伦基础相关的结构；它匹配“spectrum”“stable homotopy theory”“monoidal category”等关键词。但核心是范畴论形式化，而非模型范畴/无穷范畴或谱序列计算，若关注 infinity category、model category 或具体同伦群计算，需要人工复核其框架是否可直接使用。"
-      },
-      "first_seen_at": "2026-11-29T08:18:05.350654+00:00",
-      "last_seen_at": "2026-11-29T08:18:05.350654+00:00",
-      "retained_from_previous_run": true
-    },
-    {
       "id": "2611.39526v1",
       "source": "arXiv",
       "title": "Schemes without Sheaves",
@@ -13443,7 +12543,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.37339v1",
@@ -13939,7 +13039,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.03126v1",
@@ -14554,7 +13654,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.40998v2",
@@ -16477,7 +15577,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.01921v1",
@@ -16592,7 +15692,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.04705v1",
@@ -16718,7 +15818,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41437v1",
@@ -16853,7 +15953,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41331v3",
@@ -16993,7 +16093,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.05109v1",
@@ -17115,7 +16215,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.35061v1",
@@ -17360,7 +16460,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.34308v1",
@@ -17614,7 +16714,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.00342v1",
@@ -17878,7 +16978,7 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.34315v1",
@@ -18113,151 +17213,6 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
-      "retained_from_previous_run": false
-    },
-    {
-      "id": "2611.33372v1",
-      "source": "arXiv",
-      "title": "The generalized Segal conjecture and the coalgebraic Frobenius",
-      "authors": [
-        "Thomas Nikolaus"
-      ],
-      "summary": "We prove the generalized Segal conjecture, extending work of Bergsaker and Rognes and confirming a conjecture by the author: for every finite group $G$ and every bounded-below spectrum $X$, the Hill--Hopkins--Ravenel norm $N_e^G X$ becomes Borel-complete after completion at the augmentation ideal of the Burnside ring. Equivalently, for every non-trivial finite $p$-group $G$, the proper Tate diagonal $X\\to(X^{\\otimes G})^{\\varphi G}$ is a $p$-completion. The proof reduces to the case $X=\\Fp$, established by Bergsaker and Rognes, and removes the finiteness hypotheses from their theorem by abstract manipulations. As an application of this result, we refine the coalgebraic Frobenius to an oriented circle action (i.e. an action of the monoidal category $B\\mathbb N$) on the category of bounded-below, $p$-complete $\\mathbb{E}_\\infty$-coalgebras, confirming another conjecture by the author. The construction is based on Yuan's approach to Frobenius actions via partial algebraic $K$-theory.",
-      "published": "2026-11-24T20:02:55Z",
-      "updated": "2026-11-24T20:02:55Z",
-      "paper_url": "http://arxiv.org/abs/2611.33372v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33372v1",
-      "categories": [
-        "math.AT",
-        "math.KT"
-      ],
-      "seed_topic": "motivic_k_theory",
-      "matches": [
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.435,
-          "base_score": 0.388,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "medium",
-          "reason": "关键词命中：algebraic K-theory；arXiv 分类重合：math.AT、math.KT；时效加分 +0.05",
-          "keyword_hits": [
-            "algebraic K-theory"
-          ]
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.397,
-          "base_score": 0.33,
-          "bridge_bonus": 0.02,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "low",
-          "reason": "关键词命中：spectrum；arXiv 分类重合：math.AT；桥接 homotopy_theory↔arithmetic_geometry (hits=1/1)；时效加分 +0.05",
-          "keyword_hits": [
-            "spectrum"
-          ]
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.261,
-          "base_score": 0.194,
-          "bridge_bonus": 0.02,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "low",
-          "reason": "关键词命中：Frobenius；桥接 arithmetic_geometry↔homotopy_theory (hits=1/1)；时效加分 +0.05",
-          "keyword_hits": [
-            "Frobenius"
-          ]
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.196,
-          "base_score": 0.149,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.047,
-          "level": "low",
-          "reason": "关键词命中：Spec；时效加分 +0.05",
-          "keyword_hits": [
-            "Spec"
-          ]
-        }
-      ],
-      "best_match": {
-        "topic_id": "motivic_k_theory",
-        "topic_name": "Motivic Homotopy & K-Theory",
-        "score": 0.435,
-        "base_score": 0.388,
-        "bridge_bonus": 0.0,
-        "preference_bonus": 0.0,
-        "recency_bonus": 0.047,
-        "level": "medium",
-        "reason": "关键词命中：algebraic K-theory；arXiv 分类重合：math.AT、math.KT；时效加分 +0.05",
-        "keyword_hits": [
-          "algebraic K-theory"
-        ]
-      },
-      "top_labels": [
-        {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "base_score": 0.388,
-          "score": 0.435,
-          "level": "medium",
-          "keyword_hits": [
-            "algebraic K-theory"
-          ]
-        },
-        {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "base_score": 0.33,
-          "score": 0.397,
-          "level": "low",
-          "keyword_hits": [
-            "spectrum"
-          ]
-        },
-        {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "base_score": 0.194,
-          "score": 0.261,
-          "level": "low",
-          "keyword_hits": [
-            "Frobenius"
-          ]
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "base_score": 0.149,
-          "score": 0.196,
-          "level": "low",
-          "keyword_hits": [
-            "Spec"
-          ]
-        }
-      ],
-      "backfilled_from_recent_arxiv": true,
-      "newly_discovered_from_recent_arxiv": true,
-      "chinese_summary": {
-        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
-        "method": "We prove the generalized Segal conjecture, extending work of Bergsaker and Rognes and confirming a conjecture by the author: for every finite group $G$ and every bounded-below spectrum $X$, the Hill--Hopkins--Ravenel norm $N_e^G X$ becomes Borel-complete after completion at the augmentation ideal of",
-        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
-        "evidence": "来源摘要可在论文原文中核验。",
-        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
-        "why_relevant": "关键词命中：algebraic K-theory；arXiv 分类重合：math.AT、math.KT；时效加分 +0.05"
-      },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
       "retained_from_previous_run": true
     },
     {
@@ -18389,6 +17344,373 @@
       "first_seen_at": "2026-12-02T22:23:19.276426+00:00",
       "last_seen_at": "2026-12-02T22:23:19.276426+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.02420v1",
+      "source": "arXiv",
+      "title": "Invariance of log pluricanonical jump loci in families of compact Kähler manifolds",
+      "authors": [
+        "Zhengyu Hu",
+        "Kefeng Liu"
+      ],
+      "summary": "Let $p\\colon\\mathcal X\\to S$ be a smooth proper family of connected compact Kähler manifolds $X_t$ over a connected complex manifold. Let $\\mathcal B$ be a relative simple normal crossings $\\mathbb R$-boundary on $\\mathcal X$. For an integer $m\\ge1$, let $\\mathcal D$ be a line bundle of class $m(K_{\\mathcal X/S}+\\mathcal B)$ in $\\operatorname{Pic}(\\mathcal X)\\otimes\\mathbb R$. For $k\\ge1$, let $V_k(t)$ consist of the unitary characters of $X_t$ whose flat line bundles $P$ satisfy $h^0(X_t,\\mathcal D_t\\otimes P)\\ge k$, where $\\mathcal D_t=\\mathcal D|_{X_t}$. We prove that parallel transport along any path from $s$ to $t$ carries $V_k(s)$ onto $V_k(t)$. Moreover, each $V_k(t)$ is a finite union of translates of complex subtori of $\\operatorname{Pic}^0(X_t)$ by torsion characters.",
+      "published": "2026-12-01T18:53:43Z",
+      "updated": "2026-12-01T18:53:43Z",
+      "paper_url": "http://arxiv.org/abs/2612.02420v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02420v1",
+      "categories": [
+        "math.AG"
+      ],
+      "seed_topic": "algebraic_geometry",
+      "matches": [
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.434,
+          "base_score": 0.391,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "medium",
+          "reason": "关键词命中：line bundle；arXiv 分类重合：math.AG；时效加分 +0.04",
+          "keyword_hits": [
+            "line bundle"
+          ]
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.228,
+          "base_score": 0.185,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "low",
+          "reason": "arXiv 分类重合：math.AG；时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.226,
+          "base_score": 0.183,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "low",
+          "reason": "arXiv 分类重合：math.AG；时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.049,
+          "base_score": 0.006,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "algebraic_geometry",
+        "topic_name": "Algebraic Geometry",
+        "score": 0.434,
+        "base_score": 0.391,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.043,
+        "level": "medium",
+        "reason": "关键词命中：line bundle；arXiv 分类重合：math.AG；时效加分 +0.04",
+        "keyword_hits": [
+          "line bundle"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "base_score": 0.391,
+          "score": 0.434,
+          "level": "medium",
+          "keyword_hits": [
+            "line bundle"
+          ]
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "base_score": 0.185,
+          "score": 0.228,
+          "level": "low",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.183,
+          "score": 0.226,
+          "level": "low",
+          "keyword_hits": []
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.02420] Invariance of log pluricanonical jump loci in families of compact Kähler manifolds Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2612.02420 (math) [Submitted on 1 Dec 2026] Title: Invariance of log pluricanonical jump loci in families of compact Kähler manifolds Authors: Zhengyu Hu , Kefeng Liu View a PDF of the paper titled Invariance of log pluricanonical jump loci in families of compact K\\\"ahler manifolds, by Zhengyu Hu and 1 other authors View PDF HTML (experimental) Abstract: Let $p\\colon\\mathcal X\\to S$ be a smooth proper family of connected compact Kähler manifolds $X_t$ over a connected complex manifold. Let $\\mathcal B$ be a relative simple normal crossings $\\mathbb R$-boundary on $\\mathcal X$. For an integer $m\\ge1$, let $\\mathcal D$ be a line bundle of class $m(K_{\\mathcal X/S}+\\mathcal B)$ in $\\operatorname{Pic}(\\mathcal X)\\otimes\\mathbb R$. For $k\\ge1$, let $V_k(t)$ consist of the unitary characters of $X_t$ whose flat line bundles $P$ satisfy $h^0(X_t,\\mathcal D_t\\otimes P)\\ge k$, where $\\mathcal D_t=\\mathcal D|_{X_t}$. We prove that parallel transport along any path from $s$ to $t$ carries $V_k(s)$ onto $V_k(t)$. Moreover, each $V_k(t)$ is a finite union of translates of complex subtori of $\\operatorname{Pic}^0(X_t)$ by torsion characters. Comments: 7 pages Subjects: Algebraic Geometry (math.AG) MSC classes: Primary 32G05. Secondary 32Q15, 32L10 Cite as: arXiv:2612.02420 [math.AG] (or arXiv:2612.02420v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2612.02420 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Zhengyu Hu [ view email ] [v1] Tue, 1 Dec 2026 18:53:43 UTC (11 KB) Full-text links: Access Paper: View a PDF of the paper titled Invariance of log pluricanonical jump loci in families of compact K\\\"ahler manifolds, by Zhengyu Hu and 1 other authors View PDF HTML (experimental) TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-12 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.02420",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Let $p\\colon\\mathcal X\\to S$ be a smooth proper family of connected compact Kähler manifolds $X_t$ over a connected complex manifold.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：line bundle；arXiv 分类重合：math.AG；时效加分 +0.04"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.05968v1",
+      "source": "arXiv",
+      "title": "On integers that are representable as the sum of three units",
+      "authors": [
+        "Carina Premstaller",
+        "Jan Vondruška",
+        "Volker Ziegler"
+      ],
+      "summary": "Let $K$ be a given cubic number field such that $K/\\mathbb{Q}$ is Galois. Let $U_K$ be the group of units of $K$. Assume that $n\\in \\mathbb{Z}$ is representable as a sum of three units, that is $$n=u_1+u_2+u_3$$ for some $u_1,u_2,u_3\\in U_K$. Then we show in this paper that either $|n|\\leq C$, where $C$ is an effectively computable constant or $u_1,u_2$ and $u_3$ are algebraic conjugated, that is, $n=\\operatorname{Tr}_{K/\\mathbb{Q}}(u)$ and $u_1, u_2$ and $u_3$ are the conjugates of $u$.",
+      "published": "2026-12-03T15:55:05Z",
+      "updated": "2026-12-03T15:55:05Z",
+      "paper_url": "http://arxiv.org/abs/2612.05968v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05968v1",
+      "categories": [
+        "math.NT"
+      ],
+      "seed_topic": "arithmetic_geometry",
+      "matches": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.431,
+          "base_score": 0.385,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "medium",
+          "reason": "关键词命中：number field；arXiv 分类重合：math.NT；时效加分 +0.05",
+          "keyword_hits": [
+            "number field"
+          ]
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.056,
+          "base_score": 0.01,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.053,
+          "base_score": 0.007,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.05,
+          "base_score": 0.004,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "arithmetic_geometry",
+        "topic_name": "Arithmetic Geometry",
+        "score": 0.431,
+        "base_score": 0.385,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.046,
+        "level": "medium",
+        "reason": "关键词命中：number field；arXiv 分类重合：math.NT；时效加分 +0.05",
+        "keyword_hits": [
+          "number field"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.385,
+          "score": 0.431,
+          "level": "medium",
+          "keyword_hits": [
+            "number field"
+          ]
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.05968] On integers that are representable as the sum of three units Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Number Theory arXiv:2612.05968 (math) [Submitted on 3 Dec 2026] Title: On integers that are representable as the sum of three units Authors: Carina Premstaller , Jan Vondruška , Volker Ziegler View a PDF of the paper titled On integers that are representable as the sum of three units, by Carina Premstaller and 1 other authors View PDF HTML (experimental) Abstract: Let $K$ be a given cubic number field such that $K/\\mathbb{Q}$ is Galois. Let $U_K$ be the group of units of $K$. Assume that $n\\in \\mathbb{Z}$ is representable as a sum of three units, that is $$n=u_1+u_2+u_3$$ for some $u_1,u_2,u_3\\in U_K$. Then we show in this paper that either $|n|\\leq C$, where $C$ is an effectively computable constant or $u_1,u_2$ and $u_3$ are algebraic conjugated, that is, $n=\\operatorname{Tr}_{K/\\mathbb{Q}}(u)$ and $u_1, u_2$ and $u_3$ are the conjugates of $u$. Subjects: Number Theory (math.NT) MSC classes: 11D61 Cite as: arXiv:2612.05968 [math.NT] (or arXiv:2612.05968v1 [math.NT] for this version) https://doi.org/10.48550/arXiv.2612.05968 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Carina Premstaller [ view email ] [v1] Thu, 3 Dec 2026 15:55:05 UTC (16 KB) Full-text links: Access Paper: View a PDF of the paper titled On integers that are representable as the sum of three units, by Carina Premstaller and 1 other authors View PDF HTML (experimental) TeX Source view license Current browse context: math.NT < prev | next > new | recent | 2026-12 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.05968",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Let $K$ be a given cubic number field such that $K/\\mathbb{Q}$ is Galois.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：number field；arXiv 分类重合：math.NT；时效加分 +0.05"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.02266v1",
+      "source": "arXiv",
+      "title": "Finite generation of Cox rings of Kontsevich spaces of rational quartics",
+      "authors": [
+        "Alex Massarenti"
+      ],
+      "summary": "We prove that the Cox ring of the Kontsevich moduli space $\\overline M_{0,0}(\\mathbb{P}^r,4)$ is finitely generated for every $r\\ge1$. More precisely, these spaces are of Fano type; that is, they are Mori dream spaces and their total coordinate spaces have log terminal singularities.",
+      "published": "2026-12-01T17:28:09Z",
+      "updated": "2026-12-01T17:28:09Z",
+      "paper_url": "http://arxiv.org/abs/2612.02266v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02266v1",
+      "categories": [
+        "math.AG",
+        "math.AC",
+        "math.RA"
+      ],
+      "seed_topic": "algebraic_geometry",
+      "matches": [
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.428,
+          "base_score": 0.385,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "medium",
+          "reason": "关键词命中：moduli space；arXiv 分类重合：math.AG；时效加分 +0.04",
+          "keyword_hits": [
+            "moduli space"
+          ]
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.241,
+          "base_score": 0.186,
+          "bridge_bonus": 0.012,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "low",
+          "reason": "arXiv 分类重合：math.AG；homotopy ↔ K-theory；时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.237,
+          "base_score": 0.194,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "low",
+          "reason": "arXiv 分类重合：math.AG；时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.063,
+          "base_score": 0.008,
+          "bridge_bonus": 0.012,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.043,
+          "level": "low",
+          "reason": "homotopy ↔ K-theory；时效加分 +0.04",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "algebraic_geometry",
+        "topic_name": "Algebraic Geometry",
+        "score": 0.428,
+        "base_score": 0.385,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.043,
+        "level": "medium",
+        "reason": "关键词命中：moduli space；arXiv 分类重合：math.AG；时效加分 +0.04",
+        "keyword_hits": [
+          "moduli space"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "base_score": 0.385,
+          "score": 0.428,
+          "level": "medium",
+          "keyword_hits": [
+            "moduli space"
+          ]
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "base_score": 0.186,
+          "score": 0.241,
+          "level": "low",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.194,
+          "score": 0.237,
+          "level": "low",
+          "keyword_hits": []
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.02266] Finite generation of Cox rings of Kontsevich spaces of rational quartics Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2612.02266 (math) [Submitted on 1 Dec 2026] Title: Finite generation of Cox rings of Kontsevich spaces of rational quartics Authors: Alex Massarenti View a PDF of the paper titled Finite generation of Cox rings of Kontsevich spaces of rational quartics, by Alex Massarenti View PDF HTML (experimental) Abstract: We prove that the Cox ring of the Kontsevich moduli space $\\overline M_{0,0}(\\mathbb{P}^r,4)$ is finitely generated for every $r\\ge1$. More precisely, these spaces are of Fano type; that is, they are Mori dream spaces and their total coordinate spaces have log terminal singularities. Comments: 19 pages Subjects: Algebraic Geometry (math.AG) ; Commutative Algebra (math.AC); Rings and Algebras (math.RA) MSC classes: Primary 14E30, Secondary 13A02, 13A50, 14L24, 14D23 Cite as: arXiv:2612.02266 [math.AG] (or arXiv:2612.02266v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2612.02266 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Alex Massarenti [ view email ] [v1] Tue, 1 Dec 2026 17:28:09 UTC (32 KB) Full-text links: Access Paper: View a PDF of the paper titled Finite generation of Cox rings of Kontsevich spaces of rational quartics, by Alex Massarenti View PDF HTML (experimental) TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-12 Change to browse by: math math.AC math.RA References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.02266",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We prove that the Cox ring of the Kontsevich moduli space $\\overline M_{0,0}(\\mathbb{P}^r,4)$ is finitely generated for every $r\\ge1$.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：moduli space；arXiv 分类重合：math.AG；时效加分 +0.04"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.00660v1",
@@ -18647,120 +17969,128 @@
       "retained_from_previous_run": true
     },
     {
-      "id": "2611.33558v1",
+      "id": "2612.05737v1",
       "source": "arXiv",
-      "title": "Deleted square of a cone over a graph",
+      "title": "Symmetric transformations of inner product spaces",
       "authors": [
-        "Andrzej T. Karolak"
+        "Árpád Tóth",
+        "Gergely Zábrádi"
       ],
-      "summary": "The deleted square of a topological space is a subspace of the Cartesian product of this space with itself, obtained by removing the diagonal. Conjecturally, the deleted square of a cone over a graph has the homotopy type of a wedge sum of spheres of dimensions at most 3. We propose a geometric construction that is a key motivation for the conjecture and provides a major step towards its proof, while yielding direct results on deleted squares of certain families of graphs.",
-      "published": "2026-11-25T00:07:21Z",
-      "updated": "2026-11-25T00:07:21Z",
-      "paper_url": "http://arxiv.org/abs/2611.33558v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33558v1",
+      "summary": "We determine the orbits of the action of the orthogonal group $O_n(\\mathbb{F}_q)$ on symmetric matrices over a finite field of odd characteristic. In the spirit of \\cite[Chapter E]{Seminar} we give a full description of the orbits and enumerate their sizes. In the special case of symmetric nilpotent matrices our classification is also valid over any not necessarily finite field of characteristic different from $2$.",
+      "published": "2026-12-03T14:02:39Z",
+      "updated": "2026-12-03T14:02:39Z",
+      "paper_url": "http://arxiv.org/abs/2612.05737v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05737v1",
       "categories": [
-        "math.AT"
+        "math.NT",
+        "math.RT"
       ],
-      "seed_topic": "motivic_k_theory",
+      "seed_topic": "arithmetic_geometry",
       "matches": [
         {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
-          "score": 0.428,
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.426,
           "base_score": 0.38,
           "bridge_bonus": 0.0,
           "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
+          "recency_bonus": 0.046,
           "level": "medium",
-          "reason": "关键词命中：topological space；arXiv 分类重合：math.AT；时效加分 +0.05",
+          "reason": "关键词命中：finite field；arXiv 分类重合：math.NT；时效加分 +0.05",
           "keyword_hits": [
-            "topological space"
+            "finite field"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.194,
+          "base_score": 0.148,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "关键词命中：Spec；时效加分 +0.05",
+          "keyword_hits": [
+            "Spec"
           ]
         },
         {
           "topic_id": "motivic_k_theory",
           "topic_name": "Motivic Homotopy & K-Theory",
-          "score": 0.236,
-          "base_score": 0.188,
-          "bridge_bonus": 0.0,
-          "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
-          "level": "low",
-          "reason": "arXiv 分类重合：math.AT；时效加分 +0.05",
-          "keyword_hits": []
-        },
-        {
-          "topic_id": "algebraic_geometry",
-          "topic_name": "Algebraic Geometry",
-          "score": 0.054,
+          "score": 0.052,
           "base_score": 0.006,
           "bridge_bonus": 0.0,
           "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
+          "recency_bonus": 0.046,
           "level": "low",
           "reason": "时效加分 +0.05",
           "keyword_hits": []
         },
         {
-          "topic_id": "arithmetic_geometry",
-          "topic_name": "Arithmetic Geometry",
-          "score": 0.051,
-          "base_score": 0.003,
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.046,
+          "base_score": 0.0,
           "bridge_bonus": 0.0,
           "preference_bonus": 0.0,
-          "recency_bonus": 0.048,
+          "recency_bonus": 0.046,
           "level": "low",
           "reason": "时效加分 +0.05",
           "keyword_hits": []
         }
       ],
       "best_match": {
-        "topic_id": "homotopy_theory",
-        "topic_name": "Homotopy Theory",
-        "score": 0.428,
+        "topic_id": "arithmetic_geometry",
+        "topic_name": "Arithmetic Geometry",
+        "score": 0.426,
         "base_score": 0.38,
         "bridge_bonus": 0.0,
         "preference_bonus": 0.0,
-        "recency_bonus": 0.048,
+        "recency_bonus": 0.046,
         "level": "medium",
-        "reason": "关键词命中：topological space；arXiv 分类重合：math.AT；时效加分 +0.05",
+        "reason": "关键词命中：finite field；arXiv 分类重合：math.NT；时效加分 +0.05",
         "keyword_hits": [
-          "topological space"
+          "finite field"
         ]
       },
       "top_labels": [
         {
-          "topic_id": "homotopy_theory",
-          "topic_name": "Homotopy Theory",
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
           "base_score": 0.38,
-          "score": 0.428,
+          "score": 0.426,
           "level": "medium",
           "keyword_hits": [
-            "topological space"
+            "finite field"
           ]
         },
         {
-          "topic_id": "motivic_k_theory",
-          "topic_name": "Motivic Homotopy & K-Theory",
-          "base_score": 0.188,
-          "score": 0.236,
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "base_score": 0.148,
+          "score": 0.194,
           "level": "low",
-          "keyword_hits": []
+          "keyword_hits": [
+            "Spec"
+          ]
         }
       ],
       "backfilled_from_recent_arxiv": true,
       "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.05737] Symmetric transformations of inner product spaces Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Number Theory arXiv:2612.05737 (math) [Submitted on 3 Dec 2026] Title: Symmetric transformations of inner product spaces Authors: Árpád Tóth , Gergely Zábrádi View a PDF of the paper titled Symmetric transformations of inner product spaces, by \\'Arp\\'ad T\\'oth and Gergely Z\\'abr\\'adi View PDF HTML (experimental) Abstract: We determine the orbits of the action of the orthogonal group $O_n(\\mathbb{F}_q)$ on symmetric matrices over a finite field of odd characteristic. In the spirit of \\cite[Chapter E]{Seminar} we give a full description of the orbits and enumerate their sizes. In the special case of symmetric nilpotent matrices our classification is also valid over any not necessarily finite field of characteristic different from $2$. Comments: 16 pages, comments welcome Subjects: Number Theory (math.NT) ; Representation Theory (math.RT) Cite as: arXiv:2612.05737 [math.NT] (or arXiv:2612.05737v1 [math.NT] for this version) https://doi.org/10.48550/arXiv.2612.05737 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Gergely Zábrádi [ view email ] [v1] Thu, 3 Dec 2026 14:02:39 UTC (29 KB) Full-text links: Access Paper: View a PDF of the paper titled Symmetric transformations of inner product spaces, by \\'Arp\\'ad T\\'oth and Gergely Z\\'abr\\'adi View PDF HTML (experimental) TeX Source view license Current browse context: math.NT < prev | next > new | recent | 2026-12 Change to browse by: math math.RT References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.05737",
       "chinese_summary": {
         "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
-        "method": "The deleted square of a topological space is a subspace of the Cartesian product of this space with itself, obtained by removing the diagonal.",
+        "method": "We determine the orbits of the action of the orthogonal group $O_n(\\mathbb{F}_q)$ on symmetric matrices over a finite field of odd characteristic.",
         "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
-        "why_relevant": "关键词命中：topological space；arXiv 分类重合：math.AT；时效加分 +0.05"
+        "why_relevant": "关键词命中：finite field；arXiv 分类重合：math.NT；时效加分 +0.05"
       },
-      "first_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "last_seen_at": "2026-11-26T09:09:47.573107+00:00",
-      "retained_from_previous_run": true
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.01393v1",
@@ -18885,6 +18215,128 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
+      "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.04006v1",
+      "source": "arXiv",
+      "title": "The variance of the digits of $1/p$ in the general case",
+      "authors": [
+        "Kurt Girstmair"
+      ],
+      "summary": "Let $p\\ge 3$ be a prime and $b\\ge 2$ an integer such that $p$ does not divide $b$. Then $1/p$ has a purely periodic digit expansion with respect to the base $b$. The (smallest possible) length $l$ of a period is the (multiplicative) order of $b$ mod $p$. In the cases $l=p-1$, $l=(p-1)/2$, and, more generally, $l=(p-1)/2^e$, formulas for the variance of the digits of a period were given previously. These formulas involved Dedekind sums, class numbers of imaginary quadratic number fields, and generalized Bernoulli numbers. In the present paper we develop a theory of this kind for $l=(p-1)/m$, $m\\ge 1$, which covers all possible cases.",
+      "published": "2026-12-02T15:29:34Z",
+      "updated": "2026-12-02T15:29:34Z",
+      "paper_url": "http://arxiv.org/abs/2612.04006v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04006v1",
+      "categories": [
+        "math.NT"
+      ],
+      "seed_topic": "arithmetic_geometry",
+      "matches": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.425,
+          "base_score": 0.381,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "medium",
+          "reason": "关键词命中：number field；arXiv 分类重合：math.NT；时效加分 +0.04",
+          "keyword_hits": [
+            "number field"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.187,
+          "base_score": 0.143,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "low",
+          "reason": "关键词命中：Spec；时效加分 +0.04",
+          "keyword_hits": [
+            "Spec"
+          ]
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.053,
+          "base_score": 0.009,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.052,
+          "base_score": 0.008,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "arithmetic_geometry",
+        "topic_name": "Arithmetic Geometry",
+        "score": 0.425,
+        "base_score": 0.381,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.044,
+        "level": "medium",
+        "reason": "关键词命中：number field；arXiv 分类重合：math.NT；时效加分 +0.04",
+        "keyword_hits": [
+          "number field"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.381,
+          "score": 0.425,
+          "level": "medium",
+          "keyword_hits": [
+            "number field"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "base_score": 0.143,
+          "score": 0.187,
+          "level": "low",
+          "keyword_hits": [
+            "Spec"
+          ]
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.04006] The variance of the digits of $1/p$ in the general case Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Number Theory arXiv:2612.04006 (math) [Submitted on 2 Dec 2026] Title: The variance of the digits of $1/p$ in the general case Authors: Kurt Girstmair View a PDF of the paper titled The variance of the digits of $1/p$ in the general case, by Kurt Girstmair View PDF HTML (experimental) Abstract: Let $p\\ge 3$ be a prime and $b\\ge 2$ an integer such that $p$ does not divide $b$. Then $1/p$ has a purely periodic digit expansion with respect to the base $b$. The (smallest possible) length $l$ of a period is the (multiplicative) order of $b$ mod $p$. In the cases $l=p-1$, $l=(p-1)/2$, and, more generally, $l=(p-1)/2^e$, formulas for the variance of the digits of a period were given previously. These formulas involved Dedekind sums, class numbers of imaginary quadratic number fields, and generalized Bernoulli numbers. In the present paper we develop a theory of this kind for $l=(p-1)/m$, $m\\ge 1$, which covers all possible cases. Subjects: Number Theory (math.NT) Cite as: arXiv:2612.04006 [math.NT] (or arXiv:2612.04006v1 [math.NT] for this version) https://doi.org/10.48550/arXiv.2612.04006 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Kurt Girstmair [ view email ] [v1] Wed, 2 Dec 2026 15:29:34 UTC (9 KB) Full-text links: Access Paper: View a PDF of the paper titled The variance of the digits of $1/p$ in the general case, by Kurt Girstmair View PDF HTML (experimental) TeX Source view license Current browse context: math.NT < prev | next > new | recent | 2026-12 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.04006",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Let $p\\ge 3$ be a prime and $b\\ge 2$ an integer such that $p$ does not divide $b$.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：number field；arXiv 分类重合：math.NT；时效加分 +0.04"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -19127,6 +18579,132 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.05309v1",
+      "source": "arXiv",
+      "title": "On the generalized Franchetta conjecture for double EPW sextics",
+      "authors": [
+        "Robert Laterveer"
+      ],
+      "summary": "We prove the generalized Franchetta conjecture in codimension 3 and 4 for double EPW sextics. That is, the subgroups of generically defined cycles inside the Chow groups of codimension 3 and 4 inject into cohomology. In particular this provides a new proof of Ferretti's result stating that the Beauville-Voisin conjecture holds true for double EPW sextics of Picard number 1. As a by-product of the argument, we exhibit an explicit generically defined 2-cycle on the square of a very general Gushel-Mukai fourfold that is algebraically trivial but not rationally trivial. This implies that the very general Gushel-Mukai fourfold does not admit a generically defined Chow-Künneth decomposition that is multiplicative (in the sense of Shen-Vial).",
+      "published": "2026-12-03T09:17:38Z",
+      "updated": "2026-12-03T09:17:38Z",
+      "paper_url": "http://arxiv.org/abs/2612.05309v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05309v1",
+      "categories": [
+        "math.AG"
+      ],
+      "seed_topic": "motivic_k_theory",
+      "matches": [
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.423,
+          "base_score": 0.378,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.045,
+          "level": "medium",
+          "reason": "关键词命中：Chow group；arXiv 分类重合：math.AG；时效加分 +0.05",
+          "keyword_hits": [
+            "Chow group"
+          ]
+        },
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.236,
+          "base_score": 0.191,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.045,
+          "level": "low",
+          "reason": "arXiv 分类重合：math.AG；时效加分 +0.05",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.235,
+          "base_score": 0.19,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.045,
+          "level": "low",
+          "reason": "arXiv 分类重合：math.AG；时效加分 +0.05",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.054,
+          "base_score": 0.009,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.045,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "algebraic_geometry",
+        "topic_name": "Algebraic Geometry",
+        "score": 0.423,
+        "base_score": 0.378,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.045,
+        "level": "medium",
+        "reason": "关键词命中：Chow group；arXiv 分类重合：math.AG；时效加分 +0.05",
+        "keyword_hits": [
+          "Chow group"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "base_score": 0.378,
+          "score": 0.423,
+          "level": "medium",
+          "keyword_hits": [
+            "Chow group"
+          ]
+        },
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.191,
+          "score": 0.236,
+          "level": "low",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "base_score": 0.19,
+          "score": 0.235,
+          "level": "low",
+          "keyword_hits": []
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.05309] On the generalized Franchetta conjecture for double EPW sextics Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Algebraic Geometry arXiv:2612.05309 (math) [Submitted on 3 Dec 2026] Title: On the generalized Franchetta conjecture for double EPW sextics Authors: Robert Laterveer View a PDF of the paper titled On the generalized Franchetta conjecture for double EPW sextics, by Robert Laterveer View PDF HTML (experimental) Abstract: We prove the generalized Franchetta conjecture in codimension 3 and 4 for double EPW sextics. That is, the subgroups of generically defined cycles inside the Chow groups of codimension 3 and 4 inject into cohomology. In particular this provides a new proof of Ferretti's result stating that the Beauville-Voisin conjecture holds true for double EPW sextics of Picard number 1. As a by-product of the argument, we exhibit an explicit generically defined 2-cycle on the square of a very general Gushel-Mukai fourfold that is algebraically trivial but not rationally trivial. This implies that the very general Gushel-Mukai fourfold does not admit a generically defined Chow-Künneth decomposition that is multiplicative (in the sense of Shen-Vial). Comments: This is (a slightly modified version of) a preprint submitted March 2026. I am posting it now so that our arXiv:2611.29599 can be shortened Subjects: Algebraic Geometry (math.AG) MSC classes: 14C15, 14C25 Cite as: arXiv:2612.05309 [math.AG] (or arXiv:2612.05309v1 [math.AG] for this version) https://doi.org/10.48550/arXiv.2612.05309 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Robert Laterveer [ view email ] [v1] Thu, 3 Dec 2026 09:17:38 UTC (32 KB) Full-text links: Access Paper: View a PDF of the paper titled On the generalized Franchetta conjecture for double EPW sextics, by Robert Laterveer View PDF HTML (experimental) TeX Source view license Current browse context: math.AG < prev | next > new | recent | 2026-12 Change to browse by: math References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.05309",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We prove the generalized Franchetta conjecture in codimension 3 and 4 for double EPW sextics.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：Chow group；arXiv 分类重合：math.AG；时效加分 +0.05"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.34282v1",
       "source": "arXiv",
       "title": "Irreducible trinomials over the binary field: an elliptic-curve criterion and explicit families",
@@ -19236,6 +18814,117 @@
       "first_seen_at": "2026-11-28T08:40:15.884900+00:00",
       "last_seen_at": "2026-11-28T08:40:15.884900+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.06257v1",
+      "source": "arXiv",
+      "title": "The dual pair $\\mathrm{SL}_2^3/μ_2^Δ\\times \\mathrm{Spin}_8$ (1): principal series",
+      "authors": [
+        "Yiyang Wang"
+      ],
+      "summary": "We study the exceptional dual pair $(\\mathbf{H},\\mathbf{G})=(\\mathrm{SL}_2^3/μ_2^Δ,\\mathrm{Spin}_8)$ in the split adjoint $\\mathrm{E}_7$ over a $p$-adic field $F$. For a Zariski open dense subset of inducing characters, the big theta of a full principal series of $H$ is expressed as a degenerate principal series of $G$. We determine the big theta of each unitary principal series constituent explicitly, in terms of Langlands classification and $\\mathrm{G}_2(F)$-distinction. A byproduct in this study is an example of $π\\in \\mathrm{Irr}(G)$ with $\\dim \\operatorname{Hom}_{\\mathrm{G}_2(F)}(π,\\mathbf{1})=2$.",
+      "published": "2026-12-03T18:45:32Z",
+      "updated": "2026-12-03T18:45:32Z",
+      "paper_url": "http://arxiv.org/abs/2612.06257v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06257v1",
+      "categories": [
+        "math.NT",
+        "math.RT"
+      ],
+      "seed_topic": "arithmetic_geometry",
+      "matches": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.422,
+          "base_score": 0.376,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "medium",
+          "reason": "关键词命中：p-adic field；arXiv 分类重合：math.NT；时效加分 +0.05",
+          "keyword_hits": [
+            "p-adic field"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.055,
+          "base_score": 0.009,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.049,
+          "base_score": 0.003,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.046,
+          "base_score": 0.0,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.046,
+          "level": "low",
+          "reason": "时效加分 +0.05",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "arithmetic_geometry",
+        "topic_name": "Arithmetic Geometry",
+        "score": 0.422,
+        "base_score": 0.376,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.046,
+        "level": "medium",
+        "reason": "关键词命中：p-adic field；arXiv 分类重合：math.NT；时效加分 +0.05",
+        "keyword_hits": [
+          "p-adic field"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.376,
+          "score": 0.422,
+          "level": "medium",
+          "keyword_hits": [
+            "p-adic field"
+          ]
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.06257] The dual pair $\\mathrm{SL}_2^3/μ_2^Δ\\times \\mathrm{Spin}_8$ (1): principal series Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Number Theory arXiv:2612.06257 (math) [Submitted on 3 Dec 2026] Title: The dual pair $\\mathrm{SL}_2^3/μ_2^Δ\\times \\mathrm{Spin}_8$ (1): principal series Authors: Yiyang Wang View a PDF of the paper titled The dual pair $\\mathrm{SL}_2^3/\\mu_2^\\Delta\\times \\mathrm{Spin}_8$ (1): principal series, by Yiyang Wang View PDF HTML (experimental) Abstract: We study the exceptional dual pair $(\\mathbf{H},\\mathbf{G})=(\\mathrm{SL}_2^3/\\mu_2^\\Delta,\\mathrm{Spin}_8)$ in the split adjoint $\\mathrm{E}_7$ over a $p$-adic field $F$. For a Zariski open dense subset of inducing characters, the big theta of a full principal series of $H$ is expressed as a degenerate principal series of $G$. We determine the big theta of each unitary principal series constituent explicitly, in terms of Langlands classification and $\\mathrm{G}_2(F)$-distinction. A byproduct in this study is an example of $\\pi \\in \\mathrm{Irr}(G)$ with $\\dim \\operatorname{Hom}_{\\mathrm{G}_2(F)}(\\pi,\\mathbf{1})=2$. Subjects: Number Theory (math.NT) ; Representation Theory (math.RT) Cite as: arXiv:2612.06257 [math.NT] (or arXiv:2612.06257v1 [math.NT] for this version) https://doi.org/10.48550/arXiv.2612.06257 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Yiyang Wang [ view email ] [v1] Thu, 3 Dec 2026 18:45:32 UTC (61 KB) Full-text links: Access Paper: View a PDF of the paper titled The dual pair $\\mathrm{SL}_2^3/\\mu_2^\\Delta\\times \\mathrm{Spin}_8$ (1): principal series, by Yiyang Wang View PDF HTML (experimental) TeX Source view license Current browse context: math.NT < prev | next > new | recent | 2026-12 Change to browse by: math math.RT References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.06257",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We study the exceptional dual pair $(\\mathbf{H},\\mathbf{G})=(\\mathrm{SL}_2^3/μ_2^Δ,\\mathrm{Spin}_8)$ in the split adjoint $\\mathrm{E}_7$ over a $p$-adic field $F$.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：p-adic field；arXiv 分类重合：math.NT；时效加分 +0.05"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.02075v1",
@@ -19722,32 +19411,266 @@
       },
       "first_seen_at": "2026-12-05T08:46:48.884318+00:00",
       "last_seen_at": "2026-12-05T08:46:48.884318+00:00",
+      "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.03304v1",
+      "source": "arXiv",
+      "title": "On the vanishing of some mod $p$ multiplicity spaces for supersingular representations of ${\\rm GL}_2$ over a $p$-adic field",
+      "authors": [
+        "Haoran Wang",
+        "Yuting Yang"
+      ],
+      "summary": "Let $p$ be any prime and $F$ a finite extension of $\\mathbb{Q}_p$. We prove that \\[ \\mathrm{Hom}_H(π|_H,η)=0 \\] for every irreducible smooth supersingular $\\overline{\\mathbb{F}}_p$-representation $π$ of $\\mathrm{GL}_2(F)$ with a central character and every smooth character $η$ of $H$, where $H$ is either the diagonal torus or the multiplicative group of an unramified quadratic extension of $F$. Together with the ramified case established in our companion paper, this yields the same vanishing for every maximal torus.",
+      "published": "2026-12-02T07:19:51Z",
+      "updated": "2026-12-02T07:19:51Z",
+      "paper_url": "http://arxiv.org/abs/2612.03304v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03304v1",
+      "categories": [
+        "math.RT",
+        "math.NT"
+      ],
+      "seed_topic": "arithmetic_geometry",
+      "matches": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.421,
+          "base_score": 0.377,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "medium",
+          "reason": "关键词命中：p-adic field；arXiv 分类重合：math.NT；时效加分 +0.04",
+          "keyword_hits": [
+            "p-adic field"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.059,
+          "base_score": 0.015,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.055,
+          "base_score": 0.011,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.044,
+          "base_score": 0.0,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.044,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "arithmetic_geometry",
+        "topic_name": "Arithmetic Geometry",
+        "score": 0.421,
+        "base_score": 0.377,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.044,
+        "level": "medium",
+        "reason": "关键词命中：p-adic field；arXiv 分类重合：math.NT；时效加分 +0.04",
+        "keyword_hits": [
+          "p-adic field"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.377,
+          "score": 0.421,
+          "level": "medium",
+          "keyword_hits": [
+            "p-adic field"
+          ]
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2612.03304] On the vanishing of some mod $p$ multiplicity spaces for supersingular representations of ${\\rm GL}_2$ over a $p$-adic field Skip to main content Search arXiv Press Enter to search · Advanced search --> Mathematics > Representation Theory arXiv:2612.03304 (math) [Submitted on 2 Dec 2026] Title: On the vanishing of some mod $p$ multiplicity spaces for supersingular representations of ${\\rm GL}_2$ over a $p$-adic field Authors: Haoran Wang , Yuting Yang View a PDF of the paper titled On the vanishing of some mod $p$ multiplicity spaces for supersingular representations of ${\\rm GL}_2$ over a $p$-adic field, by Haoran Wang and 1 other authors View PDF HTML (experimental) Abstract: Let $p$ be any prime and $F$ a finite extension of $\\mathbb{Q}_p$. We prove that \\[ \\mathrm{Hom}_H(\\pi|_H,\\eta)=0 \\] for every irreducible smooth supersingular $\\overline{\\mathbb{F}}_p$-representation $\\pi$ of $\\mathrm{GL}_2(F)$ with a central character and every smooth character $\\eta$ of $H$, where $H$ is either the diagonal torus or the multiplicative group of an unramified quadratic extension of $F$. Together with the ramified case established in our companion paper, this yields the same vanishing for every maximal torus. Comments: Comments are welcome Subjects: Representation Theory (math.RT) ; Number Theory (math.NT) Cite as: arXiv:2612.03304 [math.RT] (or arXiv:2612.03304v1 [math.RT] for this version) https://doi.org/10.48550/arXiv.2612.03304 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Haoran Wang [ view email ] [v1] Wed, 2 Dec 2026 07:19:51 UTC (17 KB) Full-text links: Access Paper: View a PDF of the paper titled On the vanishing of some mod $p$ multiplicity spaces for supersingular representations of ${\\rm GL}_2$ over a $p$-adic field, by Haoran Wang and 1 other authors View PDF HTML (experimental) TeX Source view license Current browse context: math.RT < prev | next > new | recent | 2026-12 Change to browse by: math math.NT References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2612.03304",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Let $p$ be any prime and $F$ a finite extension of $\\mathbb{Q}_p$.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：p-adic field；arXiv 分类重合：math.NT；时效加分 +0.04"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2611.37639v1",
+      "source": "arXiv",
+      "title": "Canonical Quotients and Recovery of Metacyclic $2$-Class Towers over Cyclotomic $\\mathbb{Z}_2$-Extensions",
+      "authors": [
+        "Marina Palaisti"
+      ],
+      "summary": "We study how abelian unramified extensions recover the degree of a finite nonabelian, nonmodular metacyclic $2$-class tower whose Galois group has abelianization $C_2\\times C_{2^n}$, $n\\ge 2$. The quadratic layer determines a canonical quotient, realized by the maximal unramified abelian $2$-extension of one distinguished quadratic overfield. For every $2\\le j\\le n$, the three intermediate fields of degree $2^j$ in the first abelian layer have the same maximal unramified abelian $2$-extension. These common fields form a canonical filtration reaching the full tower. The corresponding class-group orders satisfy a plateau formula: a single quartic order detects whether the initial quotient is already the full tower, while higher orders recover its exact degree without choosing a chain of intermediate fields. We prove that the resulting bounds are sharp by constructing metacyclic groups with identical complete first-layer transfer diagrams attaining every permitted order. For five explicit real quadratic fields in a family of Chems-Eddin and El Mamry, class-number and capitulation computations determine the full tower groups, with orders $32$, $64$, and $128$, and identify each cyclotomic tower with the base change of its finite-base tower. Throughout, class groups are ordinary and real places are required to remain real.",
+      "published": "2026-11-27T15:47:28Z",
+      "updated": "2026-11-27T15:47:28Z",
+      "paper_url": "http://arxiv.org/abs/2611.37639v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37639v1",
+      "categories": [
+        "math.NT"
+      ],
+      "seed_topic": "algebraic_geometry",
+      "matches": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "score": 0.42,
+          "base_score": 0.383,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.037,
+          "level": "medium",
+          "reason": "关键词命中：unramified extension；arXiv 分类重合：math.NT；时效加分 +0.04",
+          "keyword_hits": [
+            "unramified extension"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "score": 0.238,
+          "base_score": 0.201,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.037,
+          "level": "low",
+          "reason": "关键词命中：base change；时效加分 +0.04",
+          "keyword_hits": [
+            "base change"
+          ]
+        },
+        {
+          "topic_id": "motivic_k_theory",
+          "topic_name": "Motivic Homotopy & K-Theory",
+          "score": 0.053,
+          "base_score": 0.016,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.037,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "homotopy_theory",
+          "topic_name": "Homotopy Theory",
+          "score": 0.048,
+          "base_score": 0.011,
+          "bridge_bonus": 0.0,
+          "preference_bonus": 0.0,
+          "recency_bonus": 0.037,
+          "level": "low",
+          "reason": "时效加分 +0.04",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "arithmetic_geometry",
+        "topic_name": "Arithmetic Geometry",
+        "score": 0.42,
+        "base_score": 0.383,
+        "bridge_bonus": 0.0,
+        "preference_bonus": 0.0,
+        "recency_bonus": 0.037,
+        "level": "medium",
+        "reason": "关键词命中：unramified extension；arXiv 分类重合：math.NT；时效加分 +0.04",
+        "keyword_hits": [
+          "unramified extension"
+        ]
+      },
+      "top_labels": [
+        {
+          "topic_id": "arithmetic_geometry",
+          "topic_name": "Arithmetic Geometry",
+          "base_score": 0.383,
+          "score": 0.42,
+          "level": "medium",
+          "keyword_hits": [
+            "unramified extension"
+          ]
+        },
+        {
+          "topic_id": "algebraic_geometry",
+          "topic_name": "Algebraic Geometry",
+          "base_score": 0.201,
+          "score": 0.238,
+          "level": "low",
+          "keyword_hits": [
+            "base change"
+          ]
+        }
+      ],
+      "backfilled_from_recent_arxiv": true,
+      "newly_discovered_from_recent_arxiv": true,
+      "fulltext_excerpt": "[2611.37639] Canonical Quotients and Recovery of Metacyclic 2-Class Towers over Cyclotomic ℤ₂-Extensions Canonical Quotients and Recovery of Metacyclic -Class Towers over Cyclotomic -Extensions Marina Palaisti Abstract. We study how abelian unramified extensions recover the degree of a finite nonabelian, nonmodular metacyclic -class tower whose Galois group has abelianization , . The quadratic layer determines a canonical quotient, realized by the maximal unramified abelian -extension of one distinguished quadratic overfield. For every , the three intermediate fields of degree in the first abelian layer have the same maximal unramified abelian -extension. These common fields form a canonical filtration reaching the full tower. The corresponding class-group orders satisfy a plateau formula: a single quartic order detects whether the initial quotient is already the full tower, while higher orders recover its exact degree without choosing a chain of intermediate fields. We prove that the resulting bounds are sharp by constructing metacyclic groups with identical complete first-layer transfer diagrams attaining every permitted order. For five explicit real quadratic fields in a family of Chems-Eddin and El Mamry, class-number and capitulation computations determine the full tower groups, with orders , , and , and identify each cyclotomic tower with the base change of its finite-base tower. Throughout, class groups are ordinary and real places are required to remain real. MSC 2020 Subject Class: 11R23, 11R29, 11R37, 20D15 Keywords: -class field tower, cyclotomic -extension, Iwasawa module, metacyclic group, Artin transfer, capitulation 1. Introduction Class field theory identifies the ideal class group of a number field with the Galois group of its maximal unramified abelian extension. Repeating this construction produces the class-field tower, whose Galois group records nonabelian information invisible in the original class group. The tower can be infinite even though the initial class group is finite, as the work of Golod–Shafarevich shows [ 14 ] . A natural way to obtain more information is to examine the class groups of unramified overfields and the ideal classes that become principal there. Artin’s interpretation of class extension by group transfer [ 2 ] makes these arithmetic observations accessible to finite-group methods. The use of such methods in -class towers goes back to Taussky [ 29 ] . For small -class groups, capitulation distinguishes nonabelian possibilities that have the same abelianization; Kisilevsky’s treatment of the four-group case [ 19 ] is a classical example. Benjamin [ 6 ] studied second Hilbert -class fields for real quadratic fields with class group , . This is the abelianization considered here. Our question is how much of a metacyclic tower its overfield class groups recover, and which additional fields reveal the information still missing. We use ordinary class groups. Accordingly, an unramified extension is required to be unramified at finite places and at real places; over a totally real field, all extensions in the tower remain totally real. For a number field or a totally real algebraic extension , write for its maximal unramified pro- extension, for its maximal unramified abelian pro- extension, and For a number field , is its ordinary -class group. If is a cyclotomic -extension, then (1.1) with norm transition maps; see [ 30 , Chapter 13] . Here is the cyclotomic extension with Galois group , and is its subextension of degree . There are two different extension processes in this problem. Moving from through the fields studies class-group growth in the cyclotomic direction. Moving from the fixed field into its unramified tower studies the nonabelian group . Iwasawa’s growth formula [ 17 ] and Greenberg’s conjecture [ 15 ] concern the first process; our recovery problem concerns the second. In particular, the degree index used below refers to unramified extensions of , not to cyclotomic levels. Section 2 explains the maps and finiteness inputs that connect the two processes. Suppose that is finite and metacyclic, nonabelian and nonmodular, with Here denotes a cyclic group of order , and the modular family is defined in Section 3 . A metacyclic group has cyclic derived subgroup, so in this setting the unramified tower stops at its second abelian stage; its degree can nevertheless vary. There are three quadratic fields between and . One is distinguished: its corresponding subgroup has noncyclic image in . Denote this field by , and write , where . The extension need not be the full tower. It is nevertheless canonical: it is the smallest natural quotient extension retaining all three quadratic transfer targets and maps. The higher layers have a stronger uniformity. For every , there are exactly three fields of degree over inside , and their maximal unramified abelian -extensions coincide. The following theorem states the resulting recovery principle without choosing generators or a chain of intermediate fields. Theorem 1.1 . Let , , , and be as above. Put . For , let , where is any field with Then is independent of the choice of . These fields are Galois over and form a canonical filtration There is an integer , , such that (1.2) (1.3) In particular, for any quartic in , (1.4) If and for arbitrary choices of such fields at degrees , then (1.5) The general recovery assertion concerns the canonical filtration and the total tower degree. Determining the group up to isomorphism requires additional recognition hypotheses, as in Corollary 4.3 . The proof is given in Section 4 . The order sequence stays constant for steps, then halves at each step. At the field level the behavior is reversed: the common abelian extension grows by degree two until it reaches the full tower. Both statements are intrinsic. The fields used to read off their orders need not belong to a selected chain. 1.1. Relation to earlier work The established transfer–capitulation correspondence is e",
+      "fulltext_source_url": "https://ar5iv.labs.arxiv.org/html/2611.37639",
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We study how abelian unramified extensions recover the degree of a finite nonabelian, nonmodular metacyclic $2$-class tower whose Galois group has abelianization $C_2\\times C_{2^n}$, $n\\ge 2$.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：unramified extension；arXiv 分类重合：math.NT；时效加分 +0.04"
+      },
+      "first_seen_at": "2026-12-06T08:32:03.076920+00:00",
+      "last_seen_at": "2026-12-06T08:32:03.076920+00:00",
       "retained_from_previous_run": false
     }
   ],
   "stats": {
-    "candidate_paper_count": 183,
-    "daily_candidate_paper_count": 183,
+    "candidate_paper_count": 163,
+    "daily_candidate_paper_count": 163,
     "raw_daily_candidate_count": 356,
     "daily_outside_cutoff_count": 283,
-    "newly_discovered_backfill_count": 183,
+    "newly_discovered_backfill_count": 163,
     "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 58,
+    "daily_backfill_candidate_count": 78,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 8,
     "filtered_low_relevance_count": 0,
     "filtered_wrong_category_count": 73,
     "filtered_disliked_count": 0,
     "arxiv_category_filter": [
-      "math.AG",
       "math.NT",
-      "math.CT",
+      "math.AG",
+      "math.KT",
       "math.AT",
-      "math.KT"
+      "math.CT"
     ],
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-04T01:44:22.389136+00:00",
+    "collection_cutoff_iso": "2026-12-05T08:46:48.884318+00:00",
     "max_per_topic": 25,
     "max_new_papers": 30,
     "sources": [
@@ -19772,7 +19695,7 @@
     "llm_rerank_before_selection": true,
     "llm_rerank_pool_size": 20,
     "fulltext_attempted_count": 20,
-    "fulltext_enriched_count": 20,
+    "fulltext_enriched_count": 18,
     "fulltext_failed_count": 0,
     "preferences_active": false,
     "preference_liked_count": 0,
@@ -19789,12 +19712,12 @@
     "dropped_disliked_count": 0,
     "max_stored_papers": 150,
     "max_data_bytes": 8388608,
-    "data_bytes": 1341413,
+    "data_bytes": 1323197,
     "storage_trimmed_count": 30,
     "storage_trimmed_by_level": {
-      "high": 4,
-      "medium": 25,
-      "low": 1,
+      "high": 1,
+      "medium": 17,
+      "low": 12,
       "unknown": 0
     },
     "storage_limit_exceeded_by_likes": false
